@@ -1,0 +1,49 @@
+X:1
+M:3/4
+L:1/8
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Eb
+[V:S] G2 G2 G2 | A4 G2 | F4 F2 | F6 |
+w: 1.~O Mas- ter, let me walk with Thee,
+w: 2.~Help me the slow of heart to move
+w: 3.~O Mas- ter, let me walk with Thee,
+w: 4.~The sore dis- trust of souls sin- cere
+w: 5.~Teach me Thy pa- tience; still with Thee
+w: 6.~In hope that sends a shin- ing ray
+[V:A] E2 E2 E2 | E4 E2 | C4 C2 | F6 |
+[V:T] B,2 B,2 B,2 | C4 B,2 | C4 F,2 | B,6 |
+[V:B] E,2 E,2 E,2 | E,4 E,2 | A,,4 =A,,2 | B,,6 |
+[V:S] B2 B2 A2 | G4 e2 | (e2 d2) c2 | B6 |
+w: In low- ly paths of ser- _ vice free;
+w: By some clear, win- ning word _ of love;
+w: Be- fore the taun- ting Pha- _ ri- see;
+w: Who can- not read Thy judg- _ ments clear,
+w: In clo- ser, dear- er, com- _ pa- ny,
+w: Far down the fu- ture’s broa- _ dening way,
+[V:A] D2 E2 F2 | E4 G2 | (G2 F2) E2 | D6 |
+[V:T] B,2 B,2 B,2 | B,4 B,2 | =A,4 =A,2 | B,6 |
+[V:B] B,,2 C,2 D,2 | E,4 C,2 | F,4 F,2 | B,,6 |
+[V:S] B2 c2 B2 | e4 d2 | (d2 c2) B2 | A4 G2 |
+w: Tell me Thy sec- ret; help _ me bear The
+w: Teach me the wa- yward feet _ to stay, And
+w: Help me to bear the sting _ of spite, The
+w: The dull- ness of the mul- _ ti- tude, Who
+w: In work that keeps faith sweet _ and strong, In
+w: In peace that on- ly Thou _ canst give, With
+[V:A] F2 F2 F2 | E4 E2 | E4 E2 | (E2 D2) E2 |
+[V:T] D2 C2 D2 | B,4 B,2 | A,4 B,2 | B,4 B,2 |
+[V:B] A,2 A,2 A,2 | G,4 G,2 | A,4 G,2 | F,4 E,2 |
+[V:S] F4 E2 | A4 G2 | (F2 C2) D2 | E6 |]
+w: strain of toil, the fret _ of care.
+w: guide them in the home- _ ward way.
+w: hate of men who hide _ Thy light.
+w: dim- ly guess that Thou _ art good.
+w: trust that tri- umphs o- _ ver wrong.
+w: Thee, O Mas- ter, let _ me live.
+[V:A] D4 C2 | F4 E2 | C4 B,2 | B,6 |]
+[V:T] A,4 G,2 | B,4 B,2 | A,4 F,2 | G,6 |]
+[V:B] B,,4 C,2 | D,4 E,2 | (A,,2 F,,2) B,,2 | E,6 |]

@@ -1,0 +1,18 @@
+X:1
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Gm
+[V:S] D | z G G [AF] | B3/2 B/ [AF] A | G G G G | ^F3 D | D G G A | B3/2 c/ A d | c B A G | D3 (D/ C/) | D =B A G | G =E D D | G (A/ =B/) c B/ A/ | A3 A | d3/2 c/ =B B | =e3/2 d/ c A | G =B d3/2 ^F/ | G4 |]
+w: 1.~I heard the voice of Je- sus say, Come un- to Me and rest; Lay down, thou wear- y one, lay down Thy head up- on My breast. _ I came to Je- sus as I was, Wear- y _ and worn and sad; I found in Him a rest- ing place, And He has made me glad.
+w: 2.~I heard the voice of Je- sus say, Be- hold, I free- ly give The liv- ing wa- ter; thir- sty one, Stoop down, and drink, and live. _ I came to Je- sus, and I drank Of that _ life giv- ing stream; My thirst was quenched, my soul re- vived, And now I live in Him.
+w: 3.~I heard the voice of Je- sus say, I am this dark world’s light; Look un- to Me, thy morn shall rise, And all thy day be bright. _ I looked to Je- sus, and I found In Him _ my star, my sun; And in that light of life I’ll walk, Till tra- veling days are done.
+w: 4.~I heard the voice of Je- sus say, My Fa- ther’s house a- bove Has ma- ny man- sions; I’ve a place Pre- pared for you in love. _ I trust in Je- sus— in that house, Ac- cor- _ ding to His word, Re- deemed by grace, my soul shall live For- ev- er with the Lord.
+[V:A] D | [DB,]3 C | [FD]2 C E | D D C E | D3 D | D D E E | D3/2 D/ D D | G D E =E | D3 D/ C/ | =B, D C B, | =E C =B, A, | =B, C/ D/ =E/ ^F/ G | ^F3 D | D3/2 D/ D =E | =E3/2 E/ E E/ ^F/ | G G ^F3/2 D/ | D4 |]
+[V:T] D, | [G,D,]3 [A,F,] | B,3/2 B,/ [B,F,] C | B, B, G, C | A,3 A, | B, B, B, C | B, G, A, A, | G, G, A, A,/ G,/ | ^F,3 =B,/ A,/ | G, G,,/ D,/ =E,/ ^F,/ G, | G, G, G, A, | G, G,/ ^F,/ G,/ A,/ =B,/ C/ | D3 ^F,/ G,/ | A,3/2 A,/ G, ^G,/ A,/ | =B,3/2 B,/ A, C | =B, D C3/2 C/ | =B,4 |]
+[V:B] D, | G,,3 F,, | [F,B,,]2 F,, F, | G, G, E, C, | D,3 ^F, | G, G, E, C, | G,, G, F, F, | E, D, C, ^C, | D,3 D, | G, G,,/ G,,/ G,, G,, | C, =E, G, ^F, | =E, E,/ D,/ C, G, | D,3 D,/ =E,/ | ^F,3/2 F,/ G, =E,/ F,/ | ^G,3/2 G,/ A, C, | D, D, D,3/2 D,/ | G,,4 |]

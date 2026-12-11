@@ -1,0 +1,42 @@
+X:1
+M:6/4
+L:1/8
+Q:1/4=185
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] A4 B2 A4 G2 | F4 D2 D6 | C4 F2 F4 A2 | A6 G6 |
+w: 1.~Je- sus, keep me near the cross, There a pre- cious foun- tain
+w: 2.~Near the cross, a trem- bling soul, Love and mer- cy found me;
+w: 3.~Near the cross! O Lamb of God, Bring its scenes be- fore me;
+w: 4.~Near the cross I’ll watch and wait Ho- ping, trust- ing ev- er,
+[V:A] F4 F2 F4 E2 | D4 D2 D6 | A,4 C2 C4 F2 | F6 E6 |
+[V:T] C4 D2 C4 B,2 | A,4 B,2 B,6 | A,4 A,2 A,4 C2 | C6 C6 |
+[V:B] F,4 F,2 F,4 C,2 | D,4 B,,2 B,,6 | F,4 F,2 F,4 F,2 | C,6 C,6 |
+[V:S] A4 B2 A4 G2 | F4 D2 D6 | C4 F2 F4 E2 | G6 F6 |
+w: Free to all, a heal- ing stream Flows from Cal- vary’s moun- tain.
+w: There the bright and morn- ing star Sheds its beams a- round me.
+w: Help me walk from day to day, With its sha- dows o’er me.
+w: Till I reach the gol- den strand, Just be- yond the ri- ver.
+[V:A] F4 F2 F4 E2 | D4 D2 B,6 | A,4 C2 C4 C2 | E6 F6 |
+[V:T] C4 D2 C4 B,2 | A,4 B,2 F,6 | F,4 A,2 A,4 G,2 | B,6 A,6 |
+[V:B] F,4 F,2 F,4 C,2 | D,4 B,,2 B,,6 | C,4 C,2 C,4 C,2 | C,6 F,6 |
+[V:S] A4 c2 c6 | B4 d2 d6 | c4 d2 c4 A2 | A6 G6 |
+w: In the cross, in the cross, Be my glo- ry ev- er;
+w: In the cross, in the cross, Be my glo- ry ev- er;
+w: In the cross, in the cross, Be my glo- ry ev- er;
+w: In the cross, in the cross, Be my glo- ry ev- er;
+[V:A] F4 F2 F6 | F4 F2 F6 | F4 F2 F4 F2 | F6 E6 |
+[V:T] C4 A,2 A,6 | D4 B,2 B,6 | A,4 B,2 A,4 C2 | C6 C6 |
+[V:B] F,4 F,2 F,6 | B,4 B,2 B,6 | F,4 F,2 F,4 F,2 | C,6 C,6 |
+[V:S] A4 B2 A4 G2 | F4 D2 D6 | C4 F2 F4 E2 | G6 F6 |]
+w: Till my rap- tured soul shall find Rest be- yond the ri- ver.
+w: Till my rap- tured soul shall find Rest be- yond the ri- ver.
+w: Till my rap- tured soul shall find Rest be- yond the ri- ver.
+w: Till my rap- tured soul shall find Rest be- yond the ri- ver.
+[V:A] C4 D2 C4 ^C2 | D4 D2 B,6 | A,4 C2 C4 C2 | E6 F6 |]
+[V:T] A,4 G,2 A,4 A,2 | A,4 B,2 F,6 | F,4 A,2 A,4 G,2 | B,6 A,6 |]
+[V:B] F,4 F,2 F,4 E,2 | D,4 B,,2 B,,6 | C,4 C,2 C,4 C,2 | C,6 F,6 |]

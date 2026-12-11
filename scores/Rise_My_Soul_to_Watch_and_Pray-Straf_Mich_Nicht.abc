@@ -1,0 +1,50 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=105
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Eb
+[V:S] G2 G2 B2 B2 | E2 F2 G4 | c2 d2 e2 G2 | F4 E4 |
+w: 1.~Rise, my soul, to watch and pray, From thy sleep a- wa- ken;
+w: 2.~Watch a- gainst the de- vil’s snares Lest a- sleep he find thee;
+w: 3.~Watch! Let not the wi- cked world With its power de- feat thee.
+w: 4.~Watch a- gainst thy- self, my soul, Lest with grace thou tri- fle;
+w: 5.~But while watch- ing, al- so pray To the Lord un- ceas- ing,
+w: 6.~There- fore let us watch and pray, Know- ing He will hear us
+[V:A] E2 E2 D2 D2 | C2 D2 E4 | E2 F2 G2 E2 | (E2 D2) E4 |
+[V:T] B,2 C2 F,2 G,2 | G,2 B,2 B,4 | A,2 A,2 B,2 C2 | (C2 B,2) G,4 |
+[V:B] E,2 C,2 B,,2 G,,2 | C,2 B,,2 E,4 | A,2 F,2 E,2 C,2 | (A,,2 B,,2) E,4 |
+[V:S] G2 G2 B2 B2 | E2 F2 G4 | c2 d2 e2 G2 | F4 E4 |
+w: Be not by the e- vil day U- na- ware be tak- en.
+w: For in- deed no pains he spares To de- ceive and blind thee.
+w: Watch lest with her pomp un- furled She be- tray and cheat thee.
+w: Let not self thy thoughts con- trol Nor God’s mer- cy sti- fle.
+w: He will free thee, be thy stay. Strength and faith in- crea- sing.
+w: As we see from day to day Dan- gers ev- er near us,
+[V:A] E2 E2 D2 D2 | C2 D2 E4 | E2 F2 G2 E2 | (E2 D2 E4) |
+[V:T] B,2 C2 F,2 G,2 | G,2 B,2 B,4 | A,2 A,2 B,2 C2 | (C2 B,2 G,4) |
+[V:B] E,2 C,2 B,,2 G,,2 | C,2 B,,2 E,4 | A,2 F,2 E,2 C,2 | (A,,2 B,,2 E,4) |
+[V:S] B2 F2 G4 | c2 G2 =A4 | B2 =A2 B2 d2 | c4 B4 |
+w: For the foe, well we know, Oft his har- vest rea- peth,
+w: Sa- tan’s prey oft are they Who se- cure are sleep- ing
+w: Watch and see lest there be Faith- less friends to charm thee,
+w: Pride and sin lurk with- in All thy hopes to scat- ter;
+w: O Lord, bless in dis- tress And let no- thing swerve me
+w: And the end doth im- pend— Our re- demp- tion nea- reth
+[V:A] B,2 D2 E4 | C2 =E2 F4 | F2 E2 F2 F2 | F4 D4 |
+[V:T] F,2 B,2 B,4 | G,2 C2 C4 | D2 C2 B,2 B,2 | (B,2 =A,2) B,4 |
+[V:B] D,2 B,,2 E,4 | =E,2 C,2 F,4 | B,,2 C,2 D,2 B,,2 | F,4 B,,4 |
+[V:S] c2 d2 e2 G2 | F4 E4 |]
+w: While the Christ- ian slee- peth.
+w: And no watch are keep- ing.
+w: Who but seek to harm thee.
+w: Heed not when they flat- ter.
+w: From the will to serve Thee.
+w: When the Lord ap- pear- eth.
+[V:A] F2 F2 G2 E2 | (E2 D2) E4 |]
+[V:T] A,2 A,2 B,2 C2 | (C2 B,2) G,4 |]
+[V:B] F,2 F,2 E,2 C,2 | (A,,2 B,,2) E,4 |]

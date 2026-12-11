@@ -1,0 +1,45 @@
+X: 1
+M: 4/4
+L: 1/4
+%%staves (S1V1 S1V2) | (S2V1 S2V2) 
+V: S1V1 clef=treble 
+V: S1V2 
+V: S2V1 clef=bass 
+V: S2V2 
+K: G
+[V: S1V1] [Q:1/4=100] G F/E/ D G | A G/A/ B G | c B/A/ B A/G/ | F/G/ A/F/ G2 |
+w: 1.~Hail, Thou _ once des- pis- èd _ Je- sus! Hail, Thou _ Ga- li- _ le- _ an _ King!
+w: 2.~Pas- chal _ Lamb, by God ap- _ point- ed, All our _ sins on _ Thee _ were _ laid;
+w: 3.~Je- sus, _ hail! en- throned in _ glo- ry, There for- _ ev- er _ to _ a- _ bide;
+w: 4.~Wor- ship, _ hon- or, power and _ bless- ing Christ is _ wor- thy _ to _ re- _ ceive;
+w: 5.~There is * plen- ti- ful re- * demp- tion In Christ's * blood that * has * been * shed; 
+[V: S1V2] D C B, B, | E E/F/ G D | E D D E | C/D/ E/D/ D2 |
+[V: S2V1] B, A,/F,/ G, G, | G, D D G, | G, F, G, B, | C/B,/ A,/C/ B,2 |
+[V: S2V2] G,, A,, B,, E, | C, D, G,, B,, | A,, D, B,, E, | A,,/B,,/ C,/D,/ G,,2 |
+[V: S1V1] G F/E/ D G | A G/A/ B G | c B/A/ B A/G/ | F/G/ A/F/ G2 |
+w: Thou didst _ suf- fer to re- _ lease us; Thou didst _ free sal- _ va- _ tion _ bring.
+w: By al- _ might- y love a- _ noint- ed, Thou hast _ full a- _ tone- _ ment _ made.
+w: All the _ heaven- ly hosts a- _ dore Thee, Sea- ted _ at Thy _ Fa- _ ther’s _ side.
+w: Loud- est _ prais- es, with- out _ ceas- ing, Right it _ is for _ us _ to _ give.
+w: There is * joy for all the * mem- bers In the * sor- rows * of * the * Head. 
+[V: S1V2] D C B, B, | E E/F/ G D | E D D E | C/D/ E/D/ D2 |
+[V: S2V1] B, A,/F,/ G, G, | G, D D G, | G, F, G, B, | C/B,/ A,/C/ B,2 |
+[V: S2V2] G,, A,, B,, E, | C, D, G,, B,, | A,, D, B,, E, | A,,/B,,/ C,/D,/ G,,2 |
+[V: S1V1] G A/B/ c B | A ^G A A | A B/c/ d G | A G/F/ (E D) |
+w: Hail, Thou _ u- ni- ver- sal Sa- vior, Who hast _ borne our sin and _ shame! _
+w: Ev- ery _ sin may be for- giv- en Through the _ vir- tue of Thy _ blood; _
+w: There for _ sin- ners Thou art plead- ing; There Thou _ dost our place pre- _ pare; _
+w: Help, ye _ bright an- gel- ic spir- its, Bring your _ sweet- est, nob- lest _ lays; _
+w: Not just * all we owe to Je- sus; It is * some- thing more than * all; * 
+[V: S1V2] B, =F E =F | E E E E | ^F D D E | D D (^C C) |
+[V: S2V1] G, =F, G, D | C B, C C | D F, G, B, | A, B, (G, F,) |
+[V: S2V2] E, D, C, D, | E, E, A,, A,, | D, C, B, E, | F,, G,, (A,, D,) |
+[V: S1V1] G F/E/ D G | A G/A/ B G | c B/A/ B A/G/ | F/G/ A/F/ G2 |]
+w: By Thy _ me- rits we find _ fa- vor; Life is _ giv- en _ through _ Thy _ name.
+w: O- pened _ is the gate of _ Hea- ven, Re- con- _ ciled are _ we _ with _ God.
+w: Thou for _ saints art in- ter- _ ced- ing Till in _ glo- ry _ they _ ap- _ pear.
+w: Help to _ sing of Je- sus’ _ me- rits, Help to _ chant Em- _ man- _ uel’s _ praise!
+w: Great- er * good be- cause of * e- vil, Lar- ger * mer- cy * through * the * fall. 
+[V: S1V2] D C B, B, | E E/F/ G D | E D D E | C/D/ E/D/ D2 |]
+[V: S2V1] B, A,/F,/ G, G, | G, D D G, | G, F, G, B, | C/B,/ A,/C/ B,2 |]
+[V: S2V2] G,, A,, B,, E, | C, D, G,, B,, | A,, D, B,, E, | A,,/B,,/ C,/D,/ G,,2 |]

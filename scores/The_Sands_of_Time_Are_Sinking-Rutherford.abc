@@ -1,0 +1,55 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=110
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] A2 | A2 A2 G3 G | F4 F2 F2 | B3 B A2 B2 |
+w: 1.~The sands of time are sin- king, The dawn of Hea- ven
+w: 2.~O Christ, He is the foun- tain, The deep, sweet well of
+w: 3.~The King there in His beau- ty, With- out a veil is
+w: 4.~With mer- cy and with judg- ment My web of time He
+w: 5.~The bride eyes not her gar- ment, But her dear bri- degroom’s
+[V:A] F2 | F2 F2 E3 E | D4 D2 F2 | F3 F F2 F2 |
+[V:T] C2 | C2 C2 B,3 B, | A,4 A,2 A,2 | D3 D C2 D2 |
+[V:B] F,2 | F,2 F,2 C,3 C, | D,4 D,2 D,2 | B,,3 B,, F,2 B,,2 |
+[V:S] G6 G2 | c3 c B2 B2 | A4 G2 G2 | F2 F2 (E F) (G E) |
+w: breaks; The sum- mer morn I’ve sighed for— The fair, sweet morn _ a- _
+w: love! The streams on earth I’ve tas- ted More deep I’ll drink _ a- _
+w: seen: It were a well spent jour- ney, Though seven deaths lay _ be- _
+w: wove, And aye, the dews of sor- row Were lu- stered with _ His _
+w: face; I will not gaze at glo- ry But on my king _ of _
+[V:A] E6 E2 | F3 F E2 E2 | F4 D2 D2 | C2 C2 C2 C2 |
+[V:T] C6 C2 | C3 C C2 C2 | C4 B,2 B,2 | A,2 A,2 (G, A,) (B, G,) |
+[V:B] C,6 B,2 | A,3 A, G,2 G,2 | F,4 B,,2 B,,2 | C,2 C,2 C,2 C,2 |
+[V:S] F6 F2 | F3 F F2 G2 | A4 A2 F2 | F3 F F2 G2 |
+w: wakes: Dark, dark hath been the mid- night, But day- spring is at
+w: bove: There to an o- cean full- ness His mer- cy doth ex-
+w: tween: The Lamb with His fair ar- my, Doth on Mount Zi- on
+w: love; I’ll bless the hand that gui- ded, I’ll bless the heart that
+w: grace. Not at the crown He gi- veth But on His pierc- èd
+[V:A] C6 C2 | D3 D F2 E2 | F4 F2 C2 | D3 D F2 E2 |
+[V:T] A,6 A,2 | D3 D _D2 _D2 | C4 C2 A,2 | D3 D _D2 _D2 |
+[V:B] F,6 F,2 | B,3 B, B,2 B,2 | F,4 F,2 F,2 | B,3 B, B,2 B,2 |
+[V:S] A6 (A B) | c2 c2 d3 c | c4 B2 B2 | A2 A2 G3 F |
+w: hand, And _ glo- ry, glo- ry dwel- leth In Em- ma- nu- el’s
+w: pand, And _ glo- ry, glo- ry dwel- leth In Em- ma- nu- el’s
+w: stand, And _ glo- ry— glo- ry dwel- leth In Em- ma- nu- el’s
+w: planned When _ throned where glo- ry dwel- leth In Em- ma- nu- el’s
+w: hand; The _ Lamb is all the glo- ry Of Em- ma- nu- el’s
+[V:A] F6 (F E) | F2 F2 F3 F | F4 E2 E2 | F2 F2 E3 C |
+[V:T] C6 C2 | C2 C2 B,3 C | C4 C2 C2 | C2 C2 B,3 A, |
+[V:B] F,6 (F, G,) | A,2 A,2 B,3 A, | A,4 G,2 G,2 | F,2 F,2 C,3 F, |
+[V:S] F6 |]
+w: land.
+w: land.
+w: land.
+w: land.
+w: land.
+[V:A] C6 |]
+[V:T] A,6 |]
+[V:B] F,6 |]

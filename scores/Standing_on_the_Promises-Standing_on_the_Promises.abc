@@ -1,0 +1,19 @@
+X:1
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Bb
+[V:S] F3/4 F1/4 (F3/4 G1/4) (F3/4 E1/4) (D3/4 E1/4) | F B B2 | G3/4 G1/4 (G3/4 A1/4) B3/4 B1/4 A3/4 G1/4 | G F F2 | F3/4 F1/4 F3/4 G1/4 F3/4 E1/4 D3/4 E1/4 | F B B2 | d3/4 d1/4 B3/4 B1/4 c3/4 c1/4 A3/4 A1/4 | B4 | d3/2- d1/4 F1/4 B2 | G3/2- G1/4 E1/4 B2 | c3/4 c1/4 c3/4 c1/4 c3/4 c1/4 B3/4 c1/4 | d B G B | d3/2- d1/4 F1/4 B2 | G3/2- G1/4 E1/4 e3/2 c/ | B3/4 B1/4 B3/4 c1/4 d3/4 d1/4 c3/4 c1/4 | B4 |]
+w: 1.~Stand- ing on _ the _ pro- _ mis- es of Christ my king, _ Through e- ter- nal a- ges let His prais- es ring, Glo- ry in the high- est, I will shout and sing, Stand- ing on the pro- mis- _ es of God. _ Stand- ing, stand- ing, Stand- ing on the pro- mis- es of God my Sa- _ vior; Stand- ing, _ stand- ing, I’m stand- ing on the pro- mis- es of God.
+w: 2.~Stand- ing on _ the _ pro- _ mis- es that can- not fail, _ When the how- ling storms of doubt and fear as- sail, By the liv- ing Word of God I shall pre- vail, Stand- ing on the pro- mis- _ es of God. _ Stand- ing, stand- ing, Stand- ing on the pro- mis- es of God my Sa- _ vior; Stand- ing, _ stand- ing, I’m stand- ing on the pro- mis- es of God.
+w: 3.~Stand- ing on _ the _ pro- _ mis- es I now can see _ Per- fect, pre- sent clean- sing in the blood for me; Stand- ing in the lib- er- ty where Christ makes free, Stand- ing on the pro- mis- _ es of God. _ Stand- ing, stand- ing, Stand- ing on the pro- mis- es of God my Sa- _ vior; Stand- ing, _ stand- ing, I’m stand- ing on the pro- mis- es of God.
+w: 4.~Stand- ing on _ the _ pro- _ mis- es of Christ the Lord, _ Bound to Him e- ter- nal- ly by love’s strong cord, O- ver- co- ming dai- ly with the Spir- it’s sword, Stand- ing on the pro- mis- _ es of God. _ Stand- ing, stand- ing, Stand- ing on the pro- mis- es of God my Sa- _ vior; Stand- ing, _ stand- ing, I’m stand- ing on the pro- mis- es of God.
+w: 5.~Stand- ing on _ the _ pro- _ mis- es I can- not fall, _ Lis- tening ev- ery mo- ment to the Spir- it’s call Rest- ing in my Sa- vior as my all in all, Stand- ing on the pro- mis- _ es of God. _ Stand- ing, stand- ing, Stand- ing on the pro- mis- es of God my Sa- _ vior; Stand- ing, _ stand- ing, I’m stand- ing on the pro- mis- es of God.
+[V:A] D3/4 D1/4 D3/4 E1/4 D3/4 C1/4 B,3/4 C1/4 | D D D2 | E3/4 E1/4 E3/4 F1/4 G3/4 G1/4 F3/4 E1/4 | E D D2 | D3/4 D1/4 D3/4 E1/4 D3/4 C1/4 B,3/4 C1/4 | D D D2 | F3/4 F1/4 D3/4 D1/4 E3/4 E1/4 E3/4 E1/4 | D4 | F3/4 F1/4 F3/4 F1/4 D3/4 D1/4 D | E3/4 E1/4 E3/4 E1/4 D3/4 D1/4 D | F3/4 F1/4 F3/4 F1/4 F3/4 F1/4 F3/4 F1/4 | F D E D | F3/4 F1/4 F3/4 F1/4 D3/4 D1/4 D | E3/4 E1/4 E3/4 E1/4 G3/4 G1/4 G/ E/ | D3/4 D1/4 D3/4 E1/4 F3/4 F1/4 E3/4 E1/4 | D4 |]
+[V:T] B,3/4 B,1/4 B,3/4 B,1/4 B,3/4 F,1/4 F,3/4 F,1/4 | B, B, B,2 | B,3/4 B,1/4 B,3/4 B,1/4 E3/4 E1/4 B,3/4 B,1/4 | B, B, B,2 | B,3/4 B,1/4 B,3/4 B,1/4 B,3/4 F,1/4 F,3/4 F,1/4 | B, F, F,2 | B,3/4 B,1/4 F,3/4 F,1/4 G,3/4 G,1/4 F,3/4 F,1/4 | F,4 | B,3/4 B,1/4 B,3/4 B,1/4 B,3/4 B,1/4 B, | B,3/4 B,1/4 B,3/4 B,1/4 B,3/4 B,1/4 B, | A,3/4 A,1/4 A,3/4 A,1/4 A,3/4 A,1/4 G,3/4 A,1/4 | B, F, B, F, | B,3/4 B,1/4 B,3/4 B,1/4 B,3/4 B,1/4 B, | B,3/4 B,1/4 B,3/4 B,1/4 B,3/4 B,1/4 B,/ G,/ | B,3/4 B,1/4 B,3/4 B,1/4 B,3/4 B,1/4 A,3/4 F,1/4 | F,4 |]
+[V:B] B,,3/4 B,,1/4 B,,3/4 B,,1/4 B,,3/4 B,,1/4 B,,3/4 B,,1/4 | B,, B,, B,,2 | E,3/4 E,1/4 E,3/4 E,1/4 E,3/4 E,1/4 E,3/4 E,1/4 | B,, B,, B,,2 | B,,3/4 B,,1/4 B,,3/4 B,,1/4 B,,3/4 B,,1/4 B,,3/4 B,,1/4 | B,, B,, B,,2 | B,,3/4 B,,1/4 B,,3/4 B,,1/4 E,3/4 E,1/4 F,3/4 F,1/4 | B,,4 | B,,3/4 B,,1/4 B,,3/4 B,,1/4 B,,3/4 B,,1/4 B,, | E,3/4 E,1/4 E,3/4 E,1/4 G,3/4 G,1/4 G, | F,3/4 F,1/4 F,3/4 F,1/4 F,3/4 F,1/4 F,3/4 F,1/4 | B, B,, B,, B,, | B,,3/4 B,,1/4 B,,3/4 B,,1/4 B,,3/4 B,,1/4 B,, | E,3/4 E,1/4 E,3/4 E,1/4 E,3/4 E,1/4 E,/ E,/ | F,3/4 F,1/4 F,3/4 F,1/4 F,3/4 F,1/4 F,3/4 F,1/4 | B,,4 |]

@@ -1,0 +1,59 @@
+X:1
+M:3/4
+L:1/8
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] D2 | G2 G2 A2 | (B2 B2) G2 | c2 c2 B2 |
+w: 1.~Ye ser- vants of God, _ your mas- ter pro-
+w: 2.~The waves of the sea _ have lift- ed their
+w: 3.~Men, de- vils eng- age, _ the bil- lows a-
+w: 4.~God ru- leth on high, _ al- might- y to
+w: 5.~Sal- va- tion to God, _ who sits on the
+w: 6.~Then let us a- dore, _ and give Him His
+[V:A] B,2 | D2 D2 D2 | (D2 D2) D2 | C2 D2 D2 |
+[V:T] G,2 | B,2 G,2 F,2 | G,2 G,2 G,2 | G,2 A,2 G,2 |
+[V:B] G,,2 | G,,2 B,,2 D,2 | (G,2 G,2) B,,2 | E,2 F,2 G,2 |
+[V:S] A4 (D C) | G2 G2 A2 | (B2 B2) c2 | (d c) B2 A2 |
+w: claim, And _ pu- blish a- broad _ His won- _ der- ful
+w: voice, Sore _ troub- led that we _ in Je- _ sus re-
+w: rise, And _ hor- ri- bly rage, _ and threat- _ en the
+w: save, And _ still He is nigh, _ His pre- _ sence we
+w: throne, Let _ all cry a- loud _ and hon- _ or the
+w: right, All _ glo- ry and power, _ and wis- _ dom and
+[V:A] D4 (D C) | B,2 D2 D2 | (D2 D2) E2 | (D E) D2 C2 |
+[V:T] F,4 F,2 | G,2 G,2 F,2 | G,2 G,2 G,2 | G,2 G,2 F,2 |
+[V:B] D,4 D,2 | G,,2 B,,2 D,2 | (G,2 G,2) E,2 | (B,, C,) D,2 D,2 |
+[V:S] G4 D2 | D2 D2 E2 | F2 F2 G2 | A2 A2 B2 |
+w: name; The name all vic- tor- ious of Je- sus ex-
+w: joice; The floods they are roa- ring, but Je- sus is
+w: skies: Their fu- ry shall ne- ver our stead- fast- ness
+w: have; The great con- gre- ga- tion His tri- umph shall
+w: Son! The prais- es of Je- sus the an- gels pro-
+w: might; All hon- or and bless- ing, with an- gels a-
+[V:A] B,4 D2 | D2 D2 ^C2 | C2 C2 B,2 | A,2 D2 G2 |
+[V:T] G,4 F,2 | F,2 F,2 G,2 | A,2 A,2 G,2 | F,2 F,2 G,2 |
+[V:B] G,,4 D,2 | D,2 D,2 D,2 | D,2 D,2 D,2 | D,2 D,2 D,2 |
+[V:S] c4 (D C) | G2 G2 A2 | B2 B2 c2 | (d c) B2 A2 |
+w: tol, His _ king- dom is glor- ious and rules _ o- ver
+w: here; While _ we are a- dor- ing, He al- _ ways is
+w: shock, The _ wea- kest be- lie- ver is built _ on a
+w: sing, As- _ cri- bing sal- va- tion to Je- _ sus our
+w: claim, Fall _ down on their fa- ces and wor- _ ship the
+w: bove, And _ thanks ne- ver ceas- ing, and in- _ fi- nite
+[V:A] F4 (D C) | B,2 D2 D2 | D2 D2 E2 | (D E) D2 C2 |
+[V:T] A,4 F,2 | G,2 G,2 F,2 | G,2 G,2 G,2 | G,2 G,2 F,2 |
+[V:B] D,4 D,2 | G,,2 B,,2 D,2 | G,2 G,2 E,2 | (B,, C,) D,2 D,2 |
+[V:S] G4 |]
+w: all.
+w: near.
+w: rock.
+w: king.
+w: Lamb.
+w: love.
+[V:A] B,4 |]
+[V:T] G,4 |]
+[V:B] G,,4 |]

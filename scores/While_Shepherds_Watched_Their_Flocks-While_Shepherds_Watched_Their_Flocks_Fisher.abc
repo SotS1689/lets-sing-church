@@ -1,0 +1,50 @@
+X:1
+M:6/8
+L:1/8
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] C | F2 A c2 A | (F F) G F2 F | G2 G G2 A |
+w: 1.~While shep- herds watched their flocks _ by night, From dan- gers that sur-
+w: 2.~The shep- herds they were sore _ a- fraid, And troub- led in their
+w: 3.~To you in Beth- le- hem _ this day Is born of ro- yal
+w: 4.~The shep- herds glo- ri- fied _ their God, For what they saw and
+[V:A] C | C2 F F2 F | (C C) C C2 D | E2 E E2 F |
+[V:T] F, | A,2 C A,2 C | (A, A,) B, A,2 A, | C2 C C2 C |
+[V:B] C, | F,2 F, F,2 F, | (C, C,) C, F,2 F, | C,2 C, C,2 C, |
+[V:S] G3- G2 C | F2 A c2 A | (F F) G F2 D | C2 F (E F) G |
+w: round; _ The an- gel of the Lord _ shone bright, With glo- ry all _ a-
+w: mind; _ I bring, said he, in white _ a- rrayed, Great joy to all _ man-
+w: line, _ A Sa- vior, who is Christ, _ the Lord, And this shall be _ a
+w: heard; _ Good will to all, the an- _ gels sang, Who love and keep _ His
+[V:A] E3- E2 C | C2 F F2 F | (C C) C C2 D | C2 C (C D) E |
+[V:T] C3- C2 F, | A,2 C A,2 C | (A, A,) B, A,2 A, | A,2 C C2 C |
+[V:B] C,3- C,2 C, | F,2 F, F,2 F, | (C, C,) C, F,2 F, | F,2 A,, C,2 C, |
+[V:S] F3- F2 | c | f f f f2 c | d2 d c2 z |
+w: round. _ All glo- ry to God! the an- gels sing,
+w: kind. _ All glo- ry to God! the an- gels sing,
+w: sign. _ All glo- ry to God! the an- gels sing,
+w: word. _ All glo- ry to God! the an- gels sing,
+[V:A] C3- C2 | F | F F F F2 F | G2 G F2 z |
+[V:T] A,3- A,2 | F, | A, A, A, A,2 A, | B,2 B, A,2 z |
+[V:B] F,3- F,2 | C, | F, F, F, F,2 A, | B,2 B, F,2 z |
+[V:S] (F G) A c2 A | F2 A G2 c | f2 f f2 c | d2 d c2 C |
+w: Peace _ on earth, good will to men; Glad ti- dings of great joy they bring, All
+w: Peace _ on earth, good will to men; Glad ti- dings of great joy they bring, All
+w: Peace _ on earth, good will to men; Glad ti- dings of great joy they bring, All
+w: Peace _ on earth, good will to men; Glad ti- dings of great joy they bring, All
+[V:A] (C D) F F2 F | F2 F E2 F | F2 F F2 F | G2 G F2 C |
+[V:T] C2 A, A,2 C | C2 C C2 F, | A,2 A, A,2 A, | B,2 B, A,2 B, |
+[V:B] F,2 F, F,2 F, | D,2 F, C,2 C, | F,2 F, F,2 A, | B,2 B, F,2 C, |
+[V:S] F2 A c2 F | (E F) G F3- | F4- F |]
+w: hail the star of Beth- _ le- hem! _ _
+w: hail the star of Beth- _ le- hem! _ _
+w: hail the star of Beth- _ le- hem! _ _
+w: hail the star of Beth- _ le- hem! _ _
+[V:A] C2 F F2 C | (C C) C C3- | C4- C |]
+[V:T] C2 C A,2 C | (C C) B, A,3- | A,4- A, |]
+[V:B] F,2 F, F,2 A,, | (C, C,) C, F,3- | F,4- F, |]

@@ -1,0 +1,54 @@
+X:1
+M:3/2
+L:1/8
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] C2 F2 G2 | A6 C2 F2 G2 | A6 A2 B2 A2 G6 F2 A2 G2 | F6 C2 F2 G2 |
+w: 1.~O hap- py day, that fixed my choice On Thee, my Sa- vior and my God! Well may this
+w: 2.~O hap- py bond, that seals my vows To Him who me- rits all my love! Let cheer- ful
+w: 3.~’Tis done: the great tran- sac- tion’s done: I am the Lord’s and He is mine; He drew me,
+w: 4.~Now rest my long di- vi- ded heart, Fixed on this bliss- ful cen- ter, rest; With ash- es
+w: 5.~High Heaven, that heard the sol- emn vow, That vow re- newed shall dai- ly hear, Till in life’s
+[V:A] C2 C2 E2 | F6 C2 C2 E2 | F6 F2 F2 F2 E6 F2 F2 E2 | F6 C2 C2 E2 |
+[V:T] A,2 A,2 C2 | C6 A,2 A,2 C2 | C6 C2 D2 C2 B,6 A,2 C2 B,2 | A,6 C2 C2 C2 |
+[V:B] F,2 F,2 C,2 | F,6 F,2 F,2 C,2 | F,6 F,2 F,2 F,2 C,6 D,2 C,2 C,2 | F,6 C,2 A,,2 C,2 |
+[V:S] A6 C2 F2 G2 | A6 A2 B2 A2 | G6 F2 A2 G2 | F6 z2 A3 B |
+w: glow- ing heart re- joice, And tell its rap- tures all a- broad. Hap- py
+w: an- thems fill His house, While to that sac- red shrine I move. Hap- py
+w: and I fol- lowed on; Charmed to con- fess the voice di- vine. Hap- py
+w: who would grudge to part When called on an- gels’ bread to feast? Hap- py
+w: lat- est hour I bow And bless in death a bond so dear. Hap- py
+[V:A] F6 C2 C2 E2 | F6 F2 F2 F2 | E6 F2 F2 E2 | F6 z2 F3 F |
+[V:T] C6 C2 C2 C2 | C6 C2 D2 C2 | B,6 A,2 C2 B,2 | A,6 z2 C3 C |
+[V:B] F,6 C,2 A,,2 C,2 | F,6 F,2 F,2 F,2 | C,6 D,2 C,2 C,2 | F,6 z2 F,3 G, |
+[V:S] c8 F3 G | A6 A2 B2 A2 | G6 F2 A2 G2 | F6 c2 c2 c2 |
+w: day, hap- py day, When Je- sus washed my sins a- way! He taught me
+w: day, hap- py day, When Je- sus washed my sins a- way! He taught me
+w: day, hap- py day, When Je- sus washed my sins a- way! He taught me
+w: day, hap- py day, When Je- sus washed my sins a- way! He taught me
+w: day, hap- py day, When Je- sus washed my sins a- way! He taught me
+[V:A] F8 F3 E | F6 F2 F2 F2 | E6 F2 F2 E2 | F6 F2 F2 F2 |
+[V:T] C8 C3 C | C6 C2 D2 C2 | B,6 A,2 C2 B,2 | A,6 A,2 A,2 A,2 |
+[V:B] A,8 A,,3 C, | F,6 F,2 F,2 F,2 | C,6 D,2 C,2 C,2 | F,6 F,2 F,2 F,2 |
+[V:S] c6 c2 d2 c2 | A6 c2 c2 c2 | c6 c2 d2 c2 | A6 z2 A3 B |
+w: how to watch and pray, And live re- joic- ing ev- ery day Hap- py
+w: how to watch and pray, And live re- joic- ing ev- ery day Hap- py
+w: how to watch and pray, And live re- joic- ing ev- ery day Hap- py
+w: how to watch and pray, And live re- joic- ing ev- ery day Hap- py
+w: how to watch and pray, And live re- joic- ing ev- ery day Hap- py
+[V:A] F6 F2 F2 F2 | F6 F2 F2 F2 | F6 F2 F2 F2 | F6 z2 F3 F |
+[V:T] A,6 A,2 B,2 A,2 | C6 A,2 A,2 A,2 | A,6 A,2 B,2 A,2 | C6 z2 C3 C |
+[V:B] F,6 F,2 F,2 F,2 | F,6 F,2 F,2 F,2 | F,6 F,2 F,2 F,2 | F,6 z2 F,3 G, |
+[V:S] c8 F3 G | A6 A2 B2 A2 | G6 F2 A2 G2 | F8 |]
+w: day, hap- py day, When Je- sus washed my sins a- way.
+w: day, hap- py day, When Je- sus washed my sins a- way.
+w: day, hap- py day, When Je- sus washed my sins a- way.
+w: day, hap- py day, When Je- sus washed my sins a- way.
+w: day, hap- py day, When Je- sus washed my sins a- way.
+[V:A] F8 F3 E | F6 F2 F2 F2 | E6 F2 F2 E2 | F8 |]
+[V:T] C8 C3 C | C6 C2 D2 C2 | B,6 A,2 C2 B,2 | A,8 |]
+[V:B] A,8 A,,3 C, | F,6 F,2 F,2 F,2 | C,6 D,2 C,2 C,2 | F,8 |]

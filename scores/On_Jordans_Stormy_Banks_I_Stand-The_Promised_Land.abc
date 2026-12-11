@@ -1,0 +1,65 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=108
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] (F G) | A2 A2 (A B) c2 | B2 B2 (B A) G2 | A2 A2 |
+w: 1.~On _ Jor- dan’s storm- _ y banks I stand, _ And cast a
+w: 2.~O _ the tran- sporting, _ rap- tu- rous scene, _ That ri- ses
+w: 3.~There _ ge- ne- rous _ fruits that never fail, _ On trees im-
+w: 4.~O’er _ all those wide _ ex- ten- ded plains _ Shines one e-
+w: 5.~No _ chilling winds or _ poi- so- nous breath _ Can reach that
+w: 6.~When _ I shall reach _ that hap- py place, _ I’ll be for-
+w: 7.~Filled _ with de- light _ my rap- tured soul _ Would here no
+[V:A] F2 | F2 F2 (F G) A2 | G2 G2 (G F) E2 | F2 F2 |
+[V:T] (A, B,) | C2 C2 C2 C2 | C2 C2 C2 C2 | C2 C2 |
+[V:B] F,2 | F,2 F,2 F,2 F,2 | C,2 C,2 C,2 C,2 | F,2 F,2 |
+[V:S] (A B) c2 | G6 (A G) | F2 (F G) A2 B2 | c2 f2 c2 (c B) |
+w: wish- _ ful eye To _ Ca- naan’s _ fair and hap- py land, Where _
+w: to _ my sight! Sweet _ fields a- _ rrayed in liv- ing green, And _
+w: mor- _ tal grow; There _ rocks and _ hills, and brooks and vales, With _
+w: ter- _ nal day; There _ God the _ Son for- ev- er reigns, And _
+w: health- _ ful shore; Sick- _ ness and _ sor- row, pain and death, Are _
+w: ev- _ er blest, For _ I shall _ see my Fa- ther’s face, And _
+w: long- _ er stay; Though _ Jor- dan’s _ waves a- round me roll, Fear- _
+[V:A] F2 F2 | E6 E2 | F2 F2 F2 G2 | A2 A2 A2 F2 |
+[V:T] C2 C2 | C6 (C B,) | A,2 (A, B,) C2 C2 | C2 C2 C2 (C D) |
+[V:B] F,2 A,,2 | C,6 C,2 | F,2 F,2 F,2 F,2 | F,2 F,2 F,2 (A,, B,,) |
+[V:S] A2 (A F) G2 G2 | F6 | F G | A2 A3/2 A1/2 (A B) c2 |
+w: my pos- _ ses- sions lie. I am bound for the pro- _ mised
+w: ri- vers _ of de- light! I am bound for the pro- _ mised
+w: milk and _ hon- ey flow. I am bound for the pro- _ mised
+w: scat- ters _ night a- way. I am bound for the pro- _ mised
+w: felt and _ feared no more. I am bound for the pro- _ mised
+w: in His _ bo- som rest. I am bound for the pro- _ mised
+w: less I’d _ launch a- way. I am bound for the pro- _ mised
+[V:A] F2 F2 E2 E2 | C6 | F F | F2 F3/2 F1/2 (F G) A2 |
+[V:T] C2 (C A,) B,2 B,2 | A,6 | A, B, | C2 C3/2 C1/2 C2 C2 |
+[V:B] C,2 C,2 C,2 C,2 | F,6 | F, F, | F,2 F,3/2 F,1/2 F,2 F,2 |
+[V:S] (B3 c B A) G G | A2 A3/2 A1/2 (A B) c2 | G6 (A G) | F2 (F G) A2 B2 |
+w: land, _ _ _ I am bound for the pro- _ mised land; Oh _ who will _ come and
+w: land, _ _ _ I am bound for the pro- _ mised land; Oh _ who will _ come and
+w: land, _ _ _ I am bound for the pro- _ mised land; Oh _ who will _ come and
+w: land, _ _ _ I am bound for the pro- _ mised land; Oh _ who will _ come and
+w: land, _ _ _ I am bound for the pro- _ mised land; Oh _ who will _ come and
+w: land, _ _ _ I am bound for the pro- _ mised land; Oh _ who will _ come and
+w: land, _ _ _ I am bound for the pro- _ mised land; Oh _ who will _ come and
+[V:A] (G3 A G F) E E | F2 F3/2 F1/2 F2 F2 | E6 E2 | F2 (F G) F2 G2 |
+[V:T] C6 C C | C2 C3/2 C1/2 C2 C2 | C6 (C B,) | A,2 (A, B,) C2 C2 |
+[V:B] C,6 C, C, | F,2 F,3/2 F,1/2 F,2 A,,2 | C,6 C,2 | F,2 F,2 F,2 F,2 |
+[V:S] c2 f2 c2 c B | A2 A F G2 G2 | F6 |]
+w: go with me? I am bound for the pro- mised land.
+w: go with me? I am bound for the pro- mised land.
+w: go with me? I am bound for the pro- mised land.
+w: go with me? I am bound for the pro- mised land.
+w: go with me? I am bound for the pro- mised land.
+w: go with me? I am bound for the pro- mised land.
+w: go with me? I am bound for the pro- mised land.
+[V:A] A2 A2 A2 F F | F2 F F E2 E2 | C6 |]
+[V:T] C2 C2 C2 F D | C2 C A, C2 B,2 | A,6 |]
+[V:B] F,2 F,2 F,2 A,, B,, | C,2 C, C, C,2 C,2 | F,6 |]

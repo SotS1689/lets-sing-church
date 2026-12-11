@@ -1,0 +1,50 @@
+X:1
+M:3/4
+L:1/8
+Q:1/4=93
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] D D G | B3 B A G | E3 A G E | D3 G B G |
+w: 1.~I’m press- ing on the up- ward way, New heights I’m gai- ning ev- ery
+w: 2.~My heart has no de- sire to stay Where doubts a- rise and fears dis-
+w: 3.~I want to live a- bove the world, Though Sa- tan’s darts at me are
+w: 4.~I want to scale the ut- most height And catch a gleam of glo- ry
+[V:A] B, B, B, | D3 D D D | C3 E E C | B,3 B, D D |
+[V:T] G, G, G, | G,3 G, F, G, | G,3 G, G, G, | G,3 G, G, G, |
+[V:B] G,, G,, G,, | G,,3 G,, A,, B,, | C,3 C, C, C, | G,,3 G,, G,, B,, |
+[V:S] A3 D D G | B3 B A G | E3 A G E | D G B2 A2 |
+w: day; Still pray- ing as I’m on- ward bound, Lord, plant my feet on high- er
+w: may; Though some may dwell where those a- bound, My prayer, my aim, is high- er
+w: hurled; For faith has caught the joy- ful sound, The song of saints on high- er
+w: bright; But still I’ll pray till Heav’n I’ve found, Lord, plant my feet on high- er
+[V:A] D3 C B, B, | D3 D D D | C3 E E C | B, B, D2 C2 |
+[V:T] F,3 F, G, G, | G,3 G, F, G, | G,3 G, G, G, | G, G, G,2 F,2 |
+[V:B] D,3 D, G,, G,, | G,,3 G,, A,, B,, | C,3 C, C, C, | D, D, D,2 D,2 |
+[V:S] G3 | D G B d3 d c B | c3 D F A | c3 c B A |
+w: ground. Lord, lift me up and let me stand, By faith, on Hea- ven’s ta- ble
+w: ground. Lord, lift me up and let me stand, By faith, on Hea- ven’s ta- ble
+w: ground. Lord, lift me up and let me stand, By faith, on Hea- ven’s ta- ble
+w: ground. Lord, lift me up and let me stand, By faith, on Hea- ven’s ta- ble
+[V:A] B,3 | B, B, D D3 D D D | D3 D D F | A3 A G F |
+[V:T] G,3 | G, G, G, B,3 B, A, G, | A,3 F, A, D | D3 D D D |
+[V:B] G,,3 | G, G, G, G,3 G, G, G, | D,3 D, D, D, | D,3 D, D, D, |
+[V:S] B3 d d B | G3 B A G | E3 A G E | D G B2 A2 |
+w: land, A high- er plane than I have found; Lord, plant my feet on high- er
+w: land, A high- er plane than I have found; Lord, plant my feet on high- er
+w: land, A high- er plane than I have found; Lord, plant my feet on high- er
+w: land, A high- er plane than I have found; Lord, plant my feet on high- er
+[V:A] G3 D D D | D3 D D D | C3 E E C | B, B, D2 C2 |
+[V:T] D3 B, B, D | B,3 G, F, G, | G,3 G, G, G, | G, G, G,2 F,2 |
+[V:B] G,3 G, G, G, | G,3 G,, A,, B,, | C,3 C, C, C, | D, D, D,2 D,2 |
+[V:S] G3 |]
+w: ground.
+w: ground.
+w: ground.
+w: ground.
+[V:A] B,3 |]
+[V:T] D,3 |]
+[V:B] G,,3 |]

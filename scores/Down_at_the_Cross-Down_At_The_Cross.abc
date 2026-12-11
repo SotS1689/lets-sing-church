@@ -1,0 +1,42 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=105
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Ab
+[V:S] c2 c3/2 B1/2 A2 A3/2 G1/2 | F2 A2 E4 | c2 c3/2 c1/2 e2 e3/2 c1/2 | A2 c2 B4 |
+w: 1.~Down at the cross where my Sa- vior died, Down where for clean- sing from sin I cried,
+w: 2.~I am so won- drous- ly saved from sin, Je- sus so sweet- ly a- bides with- in;
+w: 3.~Oh, pre- cious foun- tain that saves from sin, I am so glad I have en- tered in;
+w: 4.~Come to this foun- tain so rich and sweet, Cast thy poor soul at the Sa- vior’s feet;
+[V:A] E2 E3/2 D1/2 C2 C3/2 E1/2 | D2 D2 C4 | E2 E3/2 E1/2 A2 A3/2 A1/2 | E2 E2 E4 |
+[V:T] A,2 A,3/2 A,1/2 A,2 A,3/2 A,1/2 | A,2 A,2 A,4 | A,2 A,3/2 A,1/2 C2 C3/2 E1/2 | C2 A,2 G,4 |
+[V:B] A,,2 A,,3/2 A,,1/2 A,,2 C,3/2 C,1/2 | D,2 F,2 A,,4 | A,2 A,3/2 A,1/2 A,2 A,3/2 A,1/2 | A,2 A,2 E,4 |
+[V:S] c2 c3/2 B1/2 A2 A3/2 G1/2 | F2 A2 E4 | c3 A c2 B2 | A8 |
+w: There to my heart was the blood ap- plied; Glo- ry to His name!
+w: There at the cross where He took me in; Glo- ry to His name!
+w: There Je- sus saves me and keeps me clean; Glo- ry to His name!
+w: Plunge in to- day, and be made com- plete; Glo- ry to His name!
+[V:A] E2 E3/2 D1/2 C2 E3/2 E1/2 | D2 D2 C4 | E3 C E2 D2 | C8 |
+[V:T] A,2 A,3/2 A,1/2 A,2 A,3/2 A,1/2 | A,2 A,2 A,4 | A,3 A, A,2 G,2 | A,8 |
+[V:B] A,,2 A,,3/2 A,,1/2 A,,2 C,3/2 C,1/2 | D,2 F,2 A,,4 | E,3 E, E,2 E,2 | A,,8 |
+[V:S] A3 A A2 F2 | (E3 F A4) | c3 c c2 A2 | (B3 c B4) |
+w: Glo- ry to His name, _ _ glo- ry to His name: _ _
+w: Glo- ry to His name, _ _ glo- ry to His name: _ _
+w: Glo- ry to His name, _ _ glo- ry to His name: _ _
+w: Glo- ry to His name, _ _ glo- ry to His name: _ _
+[V:A] D3 D F2 D2 | (C3 D C4) | E3 E E2 E2 | E8 |
+[V:T] F,3 F, A,2 A,2 | A,8 | A,3 A, A,2 A,2 | (G,3 A, G,4) |
+[V:B] D,3 D, D,2 D,2 | A,,8 | A,3 A, A,2 C,2 | E,8 |
+[V:S] c2 c3/2 B1/2 A2 A3/2 G1/2 | F2 A2 E4 | c3 A c2 B2 | A6 z2 |]
+w: There to my heart was the blood ap- plied; Glo- ry to His name!
+w: There to my heart was the blood ap- plied; Glo- ry to His name!
+w: There to my heart was the blood ap- plied; Glo- ry to His name!
+w: There to my heart was the blood ap- plied; Glo- ry to His name!
+[V:A] E2 E3/2 D1/2 C2 E3/2 E1/2 | D2 D2 C4 | E3 C E2 D2 | C6 z2 |]
+[V:T] A,2 A,3/2 A,1/2 A,2 A,3/2 A,1/2 | A,2 A,2 A,4 | A,3 A, A,2 G,2 | A,6 z2 |]
+[V:B] A,,2 A,,3/2 A,,1/2 A,,2 C,3/2 C,1/2 | D,2 F,2 A,,4 | E,3 E, E,2 E,2 | A,,6 z2 |]

@@ -1,0 +1,20 @@
+X:1
+M:6/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Bb
+[V:S] (D/ E/) | F2 F F (E D) | G2 G F2 (A/ B/) | c2 c c B A | B2 d c2 c | d2 c (B2 G) | F2 D C2 (D/ E/) | F2 F (F E) D | G3 A3 | B4- B2 |]
+w: 1.~From _ ev- ery storm- y _ wind that blows, From _ ev- ery swell- ing tide of woes, There is a calm, a _ sure re- treat; ’Tis _ found be- neath _ the mer- cy seat. _
+w: 2.~There _ is a place where _ Je- sus sheds The _ oil of glad- ness on our heads; A place than all be- _ sides more sweet; It _ is the blood _ bought mer- cy seat. _
+w: 3.~There _ is a scene where _ spir- its blend, Where _ friend holds fel- low- ship with friend; Though sun- dered far, by _ faith they meet A- _ round one com- _ mon mer- cy seat. _
+w: 4.~Ah, _ whi- ther could we _ flee for aid, When _ temp- ted, des- o- late, dis- mayed, Or how the hosts of _ hell de- feat, Had _ suf- fering saints _ no mer- cy\-- seat? _
+w: 5.~There, _ there, on eag- les’ _ wings we soar, And _ time and sense seem all no more; And Heav’n comes down, our _ souls to greet, And _ glo- ry crowns _ the mer- cy seat. _
+w: 6.~Oh, _ let my hand for- _ get her skill, My _ tongue be si- lent, cold, and still, This boun- ding heart for- _ get to beat, If _ I for- get _ the mer- cy seat! _
+[V:A] B,/ C/ | D2 D D C B, | B,2 E D2 C/ D/ | E2 E E D C | D2 F F2 F | F2 F D2 E | D2 B, A,2 B,/ C/ | D2 D D C B, | B,3 E3 | D4- D2 |]
+[V:T] F, | B,2 B, B,2 F, | E,2 B, B,2 C/ B,/ | A,2 A, A, B, C | B,2 B, A,2 A, | B,2 A, B,2 B, | B,2 F, F,2 F, | B,2 B, B,2 F, | E,3 C3 | B,4- B,2 |]
+[V:B] B,, | B,,2 B,, B,,2 B,, | E,2 E, B,,2 F, | F,2 F, F,2 F, | B,,2 B,, F,2 F, | B,,2 F, G,2 E, | B,,2 D, F,2 B,, | B,,2 B,, B,,2 B,, | E,3 F,3 | B,,4- B,,2 |]

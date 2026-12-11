@@ -1,0 +1,43 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=105
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] D2 | B2 B2 B2 (c B) | A2 (G A) B2 D2 | E2 F2 G2 A2 |
+w: 1.~Lord, speak to me that _ I may _ speak In liv- ing ech- oes
+w: 2.~O lead me, Lord, that _ I may _ lead The wan- dering and the
+w: 3.~O strength- en me, that _ while I _ stand Firm on the rock, and
+w: 4.~O teach me, Lord, that _ I may _ teach The pre- cious things Thou
+w: 5.~O give Thine own sweet _ rest to _ me, That I may speak with
+w: 6.~O fill me with Thy _ full- ness, _ Lord, Un- til my very heart
+w: 7.~O use me, Lord, use _ ev- en _ me, Just as Thou wilt, and
+[V:A] D2 | D2 ^D2 E2 E2 | C2 C2 B,2 D2 | C2 C2 D2 E2 |
+[V:T] D,2 | B,2 A,2 G,2 (A, G,) | F,2 (E, F,) G,2 G,2 | G,2 A,2 G,2 E,2 |
+[V:B] D,2 | G,2 F,2 E,2 A,,2 | D,2 D,2 G,,2 B,,2 | C,2 A,,2 B,,2 ^C,2 |
+[V:S] F2 E2 D2 (D C) | B2 B2 B2 (c B) | A2 (G A) B2 D2 | E2 F2 G2 (B A) |
+w: of Thy tone; As _ Thou has sought, so _ let me _ seek Thine err- ing child- ren _
+w: wa- vering feet; O _ feed me, Lord, that _ I may _ feed Thy hung- ering ones with _
+w: strong in Thee, I _ may stretch out a _ lov- ing _ hand To wrest- lers with the _
+w: dost im- part; And _ wing my words, that _ they may _ reach The hid- den depths of _
+w: soo- thing power A _ word in sea- son, _ as from _ Thee, To wear- y ones in _
+w: o- ver- flow In _ kind- ling thought and _ glow- ing _ word, Thy love to tell, Thy _
+w: when, and where, Un- _ til Thy bless- èd _ face I _ see, Thy rest, Thy joy, Thy _
+[V:A] D2 ^C2 D2 (D =C) | B,2 ^D2 E2 E2 | C2 C2 B,2 D2 | C2 C2 D2 E2 |
+[V:T] A,2 G,2 F,2 F,2 | G,2 F,2 ^G,2 (A, =G,) | F,2 (E, F,) G,2 G,2 | G,2 A,2 G,2 (^G, A,) |
+[V:B] D,2 A,,2 D,2 D,2 | G,,2 B,,2 E,2 A,,2 | D,2 D,2 G,,2 B,,2 | C,2 A,,2 B,,2 C,2 |
+[V:S] G2 F2 G2 |]
+w: lost and lone.
+w: man- na sweet.
+w: troub- led sea.
+w: many a heart.
+w: need- ful hour.
+w: praise to show.
+w: glo- ry share.
+[V:A] D2 D2 D2 |]
+[V:T] B,2 C2 B,2 |]
+[V:B] D,2 D,2 G,,2 |]

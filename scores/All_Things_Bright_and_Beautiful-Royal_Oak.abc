@@ -1,0 +1,20 @@
+X:1
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] d B c B | (A/ G/) (F/ E/) D B | c E F (E/ F/) | G4 | d B c B | (A/ G/) (F/ E/) D B | c E F (E/ F/) | G3 D | B, D D (C/ B,/) | C E2 C | (E/ G/) A (F/ G/) A | D3 (G/ A/) | B A G (A/ B/) | c3/2 z/ A (B/ c/) | d E F (E/ F/) | G4 |]
+w: 1.~Each lit- tle flower that _ o- _ pens, Each lit- tle bird that _ sings, He made their glow- ing _ co- _ lors, He made their ti- ny _ wings. All things bright and beau- _ ti- ful, All crea- _ tures great _ and small, All _ things wise and won- _ der- ful: The _ Lord God made them _ all.
+w: 2.~The rich man in his _ cast- _ le, The poor man at his _ gate, He made them, high or _ low- _ ly, And or- dered their e- _ state. All things bright and beau- _ ti- ful, All crea- _ tures great _ and small, All _ things wise and won- _ der- ful: The _ Lord God made them _ all.
+w: 3.~The pur- ple hea- ded _ moun- _ tains, The ri- ver run- ning _ by, The sun- set and the _ morn- _ ing That brigh- tens up the _ sky. All things bright and beau- _ ti- ful, All crea- _ tures great _ and small, All _ things wise and won- _ der- ful: The _ Lord God made them _ all.
+w: 4.~The cold wind in the _ win- _ ter, The pleas- ant sum- mer _ sun, The ripe fruits in the _ gar- _ den, He made them ev- ery _ one. All things bright and beau- _ ti- ful, All crea- _ tures great _ and small, All _ things wise and won- _ der- ful: The _ Lord God made them _ all.
+w: 5.~The tall trees in the _ green- _ wood, The mea- dows where we _ play, The ru- shes by the _ wa- _ ter, To ga- ther ev- ery _ day. All things bright and beau- _ ti- ful, All crea- _ tures great _ and small, All _ things wise and won- _ der- ful: The _ Lord God made them _ all.
+w: 6.~He gave us eyes to _ see _ them, And lips that we might _ tell How great is God Al- _ might- _ y, Who has made all things _ well. All things bright and beau- _ ti- ful, All crea- _ tures great _ and small, All _ things wise and won- _ der- ful: The _ Lord God made them _ all.
+[V:A] D2 C D | E C D B | C2 A,2 | B,3 C | D2 C D | E C D B | C2 A,2 | B,3 D | B, D D C/ B,/ | C E2 C | D E D D | D3 D | D3 F | E B F D | D E A,2 | B,4 |]
+[V:T] G,2 F, G, | E, A,/ F,/ G, G, | E, C, D, D,, | G, D, G, A, | B, G, G,2 | E, A,/ F,/ G, G, | E, C, D, D,, | G,, D, G, D, | G,, G, =F, G, | E, G, A,,2 | A, G, A, F, | G,3 C | B,3 F,/ G,/ | A,3/2 z/ F, C, | G,2 D, D,, | G, D, G,,2 |]
+[V:B] B,, G,, A,, G,, | C, A,, B,, G, | E, C, D, D,, | G,, D, G, A, | G, F, E, D, | C, A,, B,, G, | E, C, D, D,, | G,, D, G, D, | G,, G, =F, G, | C,2 A,,2 | D,3 C, | B,, A,, G,, E,/ F,/ | G, F, E, D, | C, A,, D, C, | B,, C, D, D,, | G, D, G,,2 |]

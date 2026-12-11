@@ -1,0 +1,18 @@
+X:1
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Bb
+[V:S] F F | B F B c | d B e d | c B A G | F2 F F | B F B c | d B (c3/2 d/) | c B A G | F2 G G | c G F E/ D/ | C D E F | G c B A | G2 F F | B F B c | d A B G | e3/2 c/ B c | B4 |]
+w: 1.~I be- lieve in God the Fa- ther, Ma- ker of the heav'n and earth, and in Je- sus Christ, our Sa- vior, God's _ own Son, of match- less worth; by the Ho- ly Ghost con- ce- ived, vir- gin Ma- ry bore God's Son, he in whom I have be- liev- ed: God Al- might- y, Three in One.
+w: 2.~Suf- fered un- der Pon- tius Pi- late, cru- ci- fied, en- du- ring hell, laid with- in the grave so si- lent, as _ the pro- phets did fore- tell. But the stone\-- sealed tomb was emp- tied on the third day; he a- rose: in- to hea- ven made his en- try, Might- y Con- queror of his foes.
+w: 3.~At God's right hand he is sea- ted, 'til his com- ing, as he said; fi- nal judg- ment will be me- ted to _ the liv- ing and the dead. I con- fess the Ho- ly Spi- rit has been sent thro' Christ the Son to ap- ply sal- va- tion's mer- it; God the Spi- rit, Three in One.
+w: 4.~I be- lieve the church of Je- sus ho- ly, cath- o- lic re- mains; we are one thro' all the a- ges, the _ co- mmun- ion of the saints. I be- lieve sins are for- giv- en, that our bod- ies will be raised, life with God is ne- ver end- ed. A- men, let his name be praised!
+[V:A] F F | B F D F | F G E F | G D F E/ D/ | C E F F | D F D G | _G D F =E | F G F =E | C2 E D | C C C =B, | C =B, C D | E G G _G | D2 F C | F D D A/ G/ | _G D D D | E G F A | F4 |]
+[V:T] F, F, | B, F, G, A, | B, B, C B, | G, B, C B, | A,2 D C | B, A, B, G, | A, G, C B, | A, D C C/ B,/ | A,2 C =B,/ F,/ | G, G, _A, G,/ F,/ | E, G, G, B, | B, E D D | B, B, C A, | B, B, G, C | A, _G, =G, G, | G, C D E | D4 |]
+[V:B] F, F, | B, F, G, F, | B,, E, C, D, | E, G, F, G, | A, F, B, A, | G, F, G,/ F,/ E, | D, G, A, G, | A, B, C C, | F,2 C, G,/ F,/ | E, E, D, G,, | _A,, G,, C, B,, | E, C, D, D, | G, B, A, F,/ E,/ | D, B,, G, F,/ E,/ | D, D, G,, B,, | C, E, F, F, | B,,4 |]

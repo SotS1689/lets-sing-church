@@ -1,0 +1,40 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=108
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] D2 | F2 G2 A2 D2 | C2 D2 E2 F2 | G2 A2 B2 B2 |
+w: 1.~O for a clo- ser walk with God, A calm and heaven- ly
+w: 2.~Where is the bless- ed- ness I knew, When first I saw the
+w: 3.~What peace- ful hours I once en- joyed! How sweet their me- mory
+w: 4.~Re- turn, O ho- ly Dove, re- turn, Sweet mes- seng- er of
+w: 5.~The dear- est i- dol I have known, What- e’er that i- dol
+w: 6.~So shall my walk be close with God, Calm and se- rene my
+[V:A] A,2 | D2 D2 C2 A,2 | G,2 (A, B,) C2 D2 | D2 =C2 B,2 (B, ^C) |
+[V:T] F,2 | A,2 G,2 E,2 F,2 | G,2 F,2 A,2 A,2 | G,2 F,2 G,2 (D, E,) |
+[V:B] D,2 | D,2 B,,2 A,,2 F,2 | E,2 D,2 A,,2 D,2 | B,,2 A,,2 G,,2 G,,2 |
+[V:S] A6 A2 | B2 c2 d2 F2 | G2 A2 B2 A2 | G2 F2 E2 E2 |
+w: frame, A light to shine up- on the road That leads me to the
+w: Lord? Where is the soul re- fresh- ing view Of Je- sus, and His
+w: still! But they have left an a- ching void The world can ne- ver
+w: rest; I hate the sins that made Thee mourn And drove Thee from my
+w: be Help me to tear it from Thy throne, And wor- ship on- ly
+w: frame; So pur- er light shall mark the road That leads me to the
+[V:A] D6 F2 | F2 E2 D2 C2 | D2 D2 D2 C2 | D2 D2 D2 C2 |
+[V:T] F,6 F,2 | F,2 A,2 B,2 F,2 | B,2 A,2 G,2 E,2 | G,2 A,2 B,2 (A, G,) |
+[V:B] D,6 D,2 | D,2 C,2 B,,2 A,,2 | G,,2 F,,2 G,,2 A,,2 | B,,2 D,2 G,,2 A,,2 |
+[V:S] D6 |]
+w: Lamb!
+w: Word?
+w: fill.
+w: breast.
+w: Thee.
+w: Lamb.
+[V:A] D6 |]
+[V:T] F,6 |]
+[V:B] D,6 |]

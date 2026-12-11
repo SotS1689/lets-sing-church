@@ -1,0 +1,57 @@
+X: 1
+M: 4/4
+L: 1/4
+%%staves (S1V1 S1V2) | (S2V1 S2V2) 
+V: S1V1 clef=treble 
+V: S1V2 
+V: S2V1 clef=bass 
+V: S2V2 
+K: Bb
+[V: S1V1] [Q:1/4=130]  F | B A/G/ F B | (D E) F F | G/A/ B c c | d3
+w: 1.~Hail to the _ Lord’s a- noint- _ ed! Great Da- _ vid’s great- er Son;
+w: 2.~He comes, with _ suc- cor spee- _ dy To those _ who suf- fer wrong;
+w: 3.~By such shall _ He be fear- _ èd While sun _ and moon en- dure;
+w: 4.~He shall come _ down, like show- _ ers Up- on _ the fruit- ful earth,
+w: 5.~A- ra- bia’s _ des- ert rang- _ er, To Him _ shall bow the knee;
+w: 6.~Kings shall fall _ down be- fore _ Him, And gold _ and in- cense bring;
+w: 7.~For Him shall _ prayer un- ceas- _ ing And dai- _ ly vows a- scend;
+w: 8.~O’er ev- ery _ foe vic- tor- _ ious, He on _ His throne shall rest;
+[V: S1V2]  F | B A/G/ F F | (D C/B,/) C D | E F G F | F3
+[V: S2V1]  F, | B, A,/G,/ F, B, | (B, B,) A, B, | B, B, B, A, | B,3
+[V: S2V2]  F, | B, A,/G,/ F, D, | (G, G,) F, B,, | E, D, E, F, | B,,3
+[V: S1V1]  F | B A/G/ F B | (D E) F F | G/A/ B B A | B3
+w: Hail in the _ time ap- point- _ ed, His reign _ on earth be- gun!
+w: To help the _ poor and need- _ y, And bid _ the weak be strong;
+w: Be- loved, o- _ beyed, re- ver- _ èd; For He _ shall judge the poor,
+w: And love, joy, _ hope, like flow- _ ers, Spring in _ His path to birth:
+w: The E- thi- _ o- pian stran- _ ger His glo- _ ry come to see;
+w: All na- tions _ shall a- dore _ Him, His praise _ all peo- ple sing;
+w: His king- dom _ still in- crea- _ sing, A king- _ dom with- out end:
+w: From age to _ age more glor- _ ious, All bless- _ ing and all blest.
+[V: S1V2]  F | B A/G/ F F | (D C/B,/) C D | E D/E/ F F | F3
+[V: S2V1]  F, | B, A,/G,/ F, B, | (B, B,) A, B, | B, B, C C | D3
+[V: S2V2]  F, | B, A,/G,/ F, D, | (G, G,) F, B,, | E, G, F, F, | B,,3
+[V: S1V1]  B/c/ | d c d e | (c A/B/) c B/c/ | d c d e | c3
+w: He _ comes to break op- pres- _ _ sion, To _ set the cap- tive free;
+w: To _ give them songs for sigh- _ _ ing, Their _ dark- ness turn to light,
+w: Through _ chang- ing gen- er- a- _ _ tions, With _ jus- tice, mer- cy, truth;
+w: Be- _ fore Him, on the moun- _ _ tains, Shall _ peace, the her- ald, go,
+w: With _ off- erings of de- vo- _ _ tion, Ships _ from the isles shall meet,
+w: For _ He shall have do- min- _ _ ion O’er _ ri- ver, sea and shore,
+w: The _ moun- tain dews shall nour- _ _ ish A _ seed in weak- ness sown,
+w: The _ tide of time shall ne- _ _ ver His _ cov- e- nant re- move;
+[V: S1V2]  D/E/ | F F F G | (F F) F D/E/ | F F F G | F3
+[V: S2V1]  B, | B, C B, B, | (A, F,/G,/) A, B, | B, C B, B, | A,3
+[V: S2V2]  B, | B, A, B, E, | (F, F,) F, B, | B, A, B, E, | F,3
+[V: S1V1]  F | B A/G/ F B | (D E) F F | G/A/ B B A | B3 |]
+w: To take a- _ way trans- gres- _ sion, And rule _ in e- qui- ty.
+w: Whose souls, con- _ demned and dy- _ ing, Were pre- _ cious in His sight.
+w: While stars main- _ tain their sta- _ tions, Or moons _ re- new their youth.
+w: And right- eous- _ ness in foun- _ tains, From hill _ to val- ley flow.
+w: To pour the _ wealth of o- _ cean In tri- _ bute at His feet.
+w: Far as the _ eag- le’s pi- _ nion Or dove’s _ light wing can soar.
+w: Whose fruit shall _ spread and flour- _ ish And shake _ like Le- ba- non.
+w: His name shall _ stand for- ev- _ er, His name _ to us is— Love.
+[V: S1V2]  F | B A/G/ F F | (D C/B,/) C D | E D/E/ F F | F3 |]
+[V: S2V1]  F, | B, A,/G,/ F, B, | (B, B,) A, B, | B, B, C C | D3 |]
+[V: S2V2]  F, | B, A,/G,/ F, D, | (G, G,) F, B,, | E, G, F, F, | B,,3 |]

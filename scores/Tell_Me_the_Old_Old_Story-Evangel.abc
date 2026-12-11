@@ -1,0 +1,58 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=112
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] E2 E3/2 F1/2 G2 G2 | A4 G2 G2 | c2 c2 c2 (E3/2 ^F1/2) | G6 G2 |
+w: 1.~Tell me the old, old stor- y Of un- seen things a- _ bove, Of
+w: 2.~Tell me the stor- y slow- ly, That I may take it _ in, That
+w: 3.~Tell me the stor- y soft- ly, With earn- est tones and _ grave; Re-
+w: 4.~Tell me the same old stor- y When you have cause to _ fear That
+[V:A] C2 C3/2 D1/2 E2 E2 | F4 E2 E2 | E2 E2 E2 (E3/2 ^D1/2) | (E4 D2) F2 |
+[V:T] G,2 G,3/2 G,1/2 C2 C2 | C4 C2 C2 | A,2 A,2 A,2 C2 | (C4 B,2) G,2 |
+[V:B] C,2 C,3/2 C,1/2 C,2 C,2 | C,4 C,2 C,2 | A,2 A,2 A,2 A,2 | G,6 G,2 |
+[V:S] c2 c2 (c B) (A G) | (A2 B2) c2 A2 | G2 (F E) D2 (G F) | E8 |
+w: Je- sus and _ His _ glo- _ ry, Of Je- sus _ and His _ love.
+w: won- der- ful _ re- _ demp- _ tion, God’s re- me- _ dy for _ sin.
+w: mem- ber I’m _ the _ sin- _ ner Whom Je- sus _ came to _ save.
+w: this world’s emp- _ ty _ glo- _ ry Is co- sting _ me too _ dear.
+[V:A] E2 E2 (E G) (F E) | (F2 G2) A2 F2 | E2 (D C) B,2 (E D) | C8 |
+[V:T] G,2 G,2 G,2 C2 | C4 C2 C2 | C2 G,2 G,2 G,2 | G,8 |
+[V:B] C,2 C,2 C,2 C,2 | F,4 F,2 F,2 | G,2 G,2 G,,2 G,,2 | C,8 |
+[V:S] (D3/2 C1/2) D3/2 E1/2 F2 F2 | (E3/2 F1/2) G4 G2 | (^F G) (A B) c2 ^F2 | G6 G2 |
+w: Tell _ me the stor- y simp- _ ly, As to _ a _ lit- tle child, For
+w: Tell _ me the stor- y of- _ ten, For I _ for- _ get so soon; The
+w: Tell _ me the stor- y al- _ ways, If you _ would _ real- ly be, In
+w: Yes, _ and when that world’s glo- _ ry Is daw- _ ning _ on my soul, Tell
+[V:A] (B,3/2 A,1/2) B,3/2 C1/2 D2 D2 | (C3/2 D1/2) E4 E2 | D2 D2 ^F2 D2 | D6 F2 |
+[V:T] G,2 G,3/2 G,1/2 G,2 G,2 | G,2 C4 C2 | (A, B,) (C B,) A,2 C2 | B,6 G,2 |
+[V:B] G,,2 G,,3/2 G,,1/2 G,,2 G,,2 | C,2 C,4 C,2 | D,2 D,2 D,2 D,2 | G,,6 G,2 |
+[V:S] c2 c2 (c B) (A G) | (A2 B2) c2 A2 | G2 (F E) D2 (G F) | E8 |
+w: I am weak _ and _ wear- _ y, And help- less _ and de- _ filed.
+w: ear- ly dew _ of _ morn- _ ing Has passed a- _ way at _ noon.
+w: a- ny time _ of _ trou- _ ble, A com- fort- _ er to _ me.
+w: me the old, _ old _ stor- _ y: Christ Je- sus _ makes thee _ whole.
+[V:A] E2 E2 (E G) (F E) | (F2 G2) A2 F2 | E2 (D C) B,2 (E D) | C8 |
+[V:T] G,2 G,2 G,2 C2 | C4 C2 C2 | C2 G,2 G,2 G,2 | G,8 |
+[V:B] C,2 C,2 C,2 C,2 | F,4 F,2 F,2 | G,2 G,2 G,,2 G,,2 | C,8 |
+[V:S] E2 E3/2 F1/2 G2 G2 | A4 G4 | B2 B3/2 c1/2 d2 d2 | d4 c4 |
+w: Tell me the old, old stor- y, Tell me the old, old stor- y,
+w: Tell me the old, old stor- y, Tell me the old, old stor- y,
+w: Tell me the old, old stor- y, Tell me the old, old stor- y,
+w: Tell me the old, old stor- y, Tell me the old, old stor- y,
+[V:A] C2 C3/2 D1/2 E2 E2 | F4 E4 | F2 F3/2 E1/2 F2 F2 | F4 E4 |
+[V:T] G,2 G,3/2 G,1/2 C2 C2 | C4 C4 | D2 D3/2 C1/2 B,2 B,2 | B,4 C4 |
+[V:B] C,2 C,3/2 C,1/2 C,2 C,2 | F,4 C,4 | G,2 G,3/2 G,1/2 G,2 G,2 | G,4 C,4 |
+[V:S] e2 e3/2 d1/2 c2 c2 | c4 A2 A2 | G2 c2 (B c) d2 | c8 |]
+w: Tell me the old, old stor- y, Of Je- sus and _ His love.
+w: Tell me the old, old stor- y, Of Je- sus and _ His love.
+w: Tell me the old, old stor- y, Of Je- sus and _ His love.
+w: Tell me the old, old stor- y, Of Je- sus and _ His love.
+[V:A] G2 G3/2 F1/2 E2 G2 | F4 F2 F2 | E2 E2 (D E) F2 | E8 |]
+[V:T] C2 C3/2 G,1/2 G,2 _B,2 | A,4 C2 C2 | C2 G,2 G,2 G,2 | G,8 |]
+[V:B] C,2 C,3/2 C,1/2 C,2 C,2 | F,4 F,2 F,2 | G,2 G,2 G,2 G,,2 | C,8 |]

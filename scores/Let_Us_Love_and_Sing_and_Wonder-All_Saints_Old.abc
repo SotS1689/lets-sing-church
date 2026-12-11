@@ -1,0 +1,40 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=108
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] c2 G2 A2 A2 | G3 F E2 C2 | G2 (A B) c2 B2 | A2 A2 G4 |
+w: 1.~Let us love and sing and won- der, Let us _ praise the Sa- vior’s name!
+w: 2.~Let us love the Lord who bought us, Pi- tied _ us when e- ne- mies,
+w: 3.~Let us sing, though fierce temp- ta- tion Threat- en _ hard to bear us down!
+w: 4.~Let us won- der, grace and jus- tice Join and _ point to mer- cy’s store;
+w: 5.~Let us praise, and join the cho- rus Of the _ saints en- throned on high;
+w: 6.~Hark! the name of Je- sus, soun- ded Loud, from _ gol- den harps a- bove!
+[V:A] E2 G2 F2 F2 | D2 (B,2 C2) C2 | D2 D2 C2 D2 | E2 (D C) B,4 |
+[V:T] G,2 C2 C2 D2 | G,2 G,2 G,2 E,2 | G,2 (^F, G,) G,2 G,2 | G,2 ^F,2 G,4 |
+[V:B] C,2 E,2 F,2 (D, C,) | B,,2 G,,2 C,2 C,2 | B,,2 (D, G,) E,2 D,2 | C,2 D,2 G,4 |
+[V:S] c2 G2 A2 A2 | G3 F E2 C2 | G2 (A B) c2 B2 | A2 A2 G4 |
+w: He has hushed the law’s loud thun- der, He has _ quenched Mount Si- nai’s flame.
+w: Called us by His grace, and taught us, Gave us _ ears and gave us eyes:
+w: For the Lord, our strong sal- va- tion, Holds in _ view the con- queror’s crown:
+w: When through grace in Christ our trust is, Jus- tice _ smiles and asks no more:
+w: Here they tru- sted Him be- fore us, Now their _ prais- es fill the sky:
+w: Lord, we blush, and are con- found- ed, Faint our _ prais- es, cold our love!
+[V:A] C2 E2 F2 F2 | D2 (D2 C2) C2 | D2 D2 C2 D2 | E2 (D C) B,4 |
+[V:T] G,2 C2 C2 D2 | G,2 G,2 G,2 E,2 | G,2 (^F, G,) G,2 G,2 | G,2 ^F,2 G,4 |
+[V:B] E,2 C,2 F,2 (D, C,) | B,,2 G,,2 C,2 C,2 | B,,2 (D, G,) E,2 D,2 | C,2 D,2 G,,4 |
+[V:S] d2 d2 d2 (c d) | e2 (d c) d4 | c2 G2 (A B) c2 | d2 d2 c4 |]
+w: He has washed us _ with His _ blood, He has brought _ us nigh to God.
+w: He has washed us _ with His _ blood, He pre- sents _ our souls to God.
+w: He who washed us _ with His _ blood Soon will bring _ us home to God.
+w: He who washed us _ with His _ blood Has se- cured _ our way to God.
+w: Thou hast washed us _ with Your _ blood; Thou art wor- _ thy, Lamb of God!
+w: Wash our souls and _ songs with _ blood, For by Thee _ we come to God.
+[V:A] G2 A2 G2 G2 | G2 G2 G4 | E2 G2 F2 E2 | A2 (G F) E4 |]
+[V:T] B,2 (D C) B,2 (C B,) | C2 (B, C) B,4 | C2 C2 C2 C2 | C2 B,2 C4 |]
+[V:B] G,2 ^F,2 (G, =F,) (E, D,) | C,2 (G, E,) G,4 | A,2 E,2 F,2 A,2 | F,2 G,2 C,4 |]

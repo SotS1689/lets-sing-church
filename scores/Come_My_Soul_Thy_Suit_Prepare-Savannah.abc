@@ -1,0 +1,21 @@
+X:1
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:D
+[V:S] A (A/ G/) | F E (D/ E/) F | E2 A (A/ G/) | F E (D/ E/) F | E2 A A | B (A/ G/) F ^G | A2 B c | d (F/ E/) F E | D4 |]
+w: 1.~Come, my _ soul, thy suit _ pre- pare, Je- sus _ loves to an- _ swer prayer; He Him- self has _ bid thee pray, There- fore will not _ say thee nay.
+w: 2.~Thou art _ com- ing to _ a king, Large pe- _ ti- tions with _ thee bring; For His grace and _ power are such, None can ev- er _ ask too much.
+w: 3.~With my _ bur- den I _ be- gin, Lord, re- _ move this load _ of sin! Let Thy blood, for _ sin- ners spilt, Set my con- science _ free from guilt.
+w: 4.~Lord! I _ come to Thee _ for rest, Take pos- _ ses- sion of _ my breast; There Thy blood bought _ right main- tain, And with- out a _ ri- val reign.
+w: 5.~As the _ i- mage in _ the glass An- swers _ the be- hol- _ der’s face; Thus un- to my _ heart ap- pear, Print Thine own re- _ sem- blance there.
+w: 6.~While I _ am a pil- _ grim here, Let Thy _ love my spi- _ rit cheer; As my guide, my _ guard, my friend, Lead me to my _ jour- ney’s end.
+w: 7.~Show me _ what I have _ to do, Ev- ery _ hour my strength _ re- new; Let me live a _ life of faith, Let me die Thy _ peo- ple’s death.
+[V:A] D E | D C D/ E/ D | C2 D C | D C B, D | C2 D D | D E D D | C2 D E | D D D C | D4 |]
+[V:T] F, A, | A, A, A, A, | A,2 A, A, | A, G, F, B, | E,2 D, D/ C/ | B, E, A, B, | E,2 B, ^A, | B, B, A, G, | F,4 |]
+[V:B] D, C, | D, G, F, D, | A,,2 F, E, | D, A,, B,, ^G,, | A,, G,, F,, F, | G, C, D,/ C,/ B,, | A,,2 G,, F,, | B,, G,, A,, A,, | D,4 |]

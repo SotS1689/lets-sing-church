@@ -1,0 +1,23 @@
+X:1
+M:6/8
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Ab
+[V:S] A/ c c/ | (c/ B/) c/ A A/ | A A/ B B/ | (B/ A/) B/ c3/2 | e d/ c c/ | (c/ B/) c/ A A/ | A A/ (B/ c/) d/ | c B/ A3/2- | A3/2 c3/2 | (c/ B/) c/ A3/2 | A3/2 B3/2 | (B/ A/) B/ c3/2 | e d/ c3/2 | c/ B/ c/ A3/2 | A A/ (B/ c/) d/ | c B/ A3/2 |]
+w: 1.~There is a name _ I love to hear, I love to speak _ its worth; It sounds like mu- sic _ in mine ear, The sweet- est _ name on earth. O _ how I _ love Je- sus, O how _ I love Je- sus, O how I love Je- sus, Be- cause _ He first loved me!
+w: 2.~It tells me of _ a Sa- vior’s love, Who died to set _ me free; It tells me of His _ pre- cious blood, The sin- ner’s _ per- fect plea. O _ how I _ love Je- sus, O how _ I love Je- sus, O how I love Je- sus, Be- cause _ He first loved me!
+w: 3.~It tells me of _ a Fa- ther’s smile Beam- ing up- on _ His child; It cheers me through this _ lit- tle while, Through des- ert, _ waste, and wild. O _ how I _ love Je- sus, O how _ I love Je- sus, O how I love Je- sus, Be- cause _ He first loved me!
+w: 4.~It tells me what _ my Fa- ther hath In store for ev- _ ery day, And though I tread a _ dark- some path, Yields sun- shine _ all the way. O _ how I _ love Je- sus, O how _ I love Je- sus, O how I love Je- sus, Be- cause _ He first loved me!
+w: 5.~It tells of One _ whose lov- ing heart Can feel my deep- _ est woe; Who in my sor- row _ bears a part, That none can _ bear be- low. O _ how I _ love Je- sus, O how _ I love Je- sus, O how I love Je- sus, Be- cause _ He first loved me!
+w: 6.~It bids my trem- _ bling heart re- joice; It dries each ris- _ ing tear; It tells me, in a _ still small voice, To trust and _ ne- ver fear. O _ how I _ love Je- sus, O how _ I love Je- sus, O how I love Je- sus, Be- cause _ He first loved me!
+w: 7.~Je- sus, the name _ I love so well, The name I love _ to hear! No saint on earth its _ worth can tell, No heart con- _ ceive how dear. O _ how I _ love Je- sus, O how _ I love Je- sus, O how I love Je- sus, Be- cause _ He first loved me!
+w: 8.~This name shall shed _ its fra- grance still A- long this thorn- _ y road, Shall sweet- ly smooth the _ rug- ged hill That leads me _ up to God. O _ how I _ love Je- sus, O how _ I love Je- sus, O how I love Je- sus, Be- cause _ He first loved me!
+w: 9.~And there, with all _ the blood\-- bought throng, From sin and sor- _ row free, I’ll sing the new e- _ ter- nal song Of Je- sus’ _ love to me. O _ how I _ love Je- sus, O how _ I love Je- sus, O how I love Je- sus, Be- cause _ He first loved me!
+[V:A] C/ E E/ | E/ D/ E/ C C/ | C E/ E E/ | E E/ E3/2 | A E/ E E/ | E/ D/ E/ C C/ | C E/ F F/ | E D/ C3/2- | C3/2 E3/2 | E/ D/ E/ C3/2 | C E/ D3/2 | D/ C/ D/ E3/2 | A3/2 E3/2 | E/ D/ E/ C3/2 | C E/ F F/ | E D/ C3/2 |]
+[V:T] A,/ A, A,/ | A, A,/ A, A,/ | A, A,/ G, G,/ | G,/ F,/ G,/ A,3/2 | C B,/ A, A,/ | A, A,/ A, A,/ | A, A,/ A, A,/ | A, G,/ A,3/2- | A,3/2 A,3/2 | A,/ A,/ A,/ A,3/2 | A,3/2 G,3/2 | G,/ A,/ G,/ A,3/2 | C B,/ A,3/2 | A,/ A,/ A,/ A,3/2 | A, A,/ A, A,/ | A, G,/ A,3/2 |]
+[V:B] A,,/ A,, A,,/ | A,, A,,/ A,, A,,/ | A,, C,/ E, E,/ | E, E,/ A,3/2 | C A,/ A,, A,,/ | A,, A,,/ A,, A,,/ | A,, C,/ D, D,/ | E, E,/ A,,3/2- | A,,3/2 A,,3/2 | A,,/ A,,/ A,,/ A,,3/2 | A,, C,/ E,3/2 | E,/ E,/ E,/ A,3/2 | A,3/2 A,,3/2 | A,,/ A,,/ A,,/ A,,3/2 | A,, D,/ D, D,/ | E, E,/ A,,3/2 |]

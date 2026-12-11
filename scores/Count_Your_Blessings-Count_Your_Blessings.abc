@@ -1,0 +1,74 @@
+X:1
+M:2/4
+L:1/8
+Q:1/4=97
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Eb
+[V:S] G G G A | B B B G | A2 G2 | A4 |
+w: 1.~When up- on life’s bil- lows You are tem- pest tossed,
+w: 2.~Are you ev- er bur- dened With a load of care?
+w: 3.~When you look at o- thers With their lands and gold,
+w: 4.~So, a- mid the con- flict Whe- ther great or small,
+[V:A] E E E F | G G G E | F2 E2 | F4 |
+[V:T] B, B, B, B, | E E E B, | B,2 B,2 | B,4 |
+[V:B] E, E, E, E, | E, E, E, E, | B,,2 B,,2 | B,,4 |
+[V:S] F G A B | d c B A | G2 A2 | B4 |
+w: When you are dis- cour- aged, Thin- king all is lost,
+w: Does the cross seem hea- vy You are called to bear?
+w: Think that Christ has pro- mised You His wealth un- told;
+w: Do not be di- shear- tened, God is o- ver all;
+[V:A] D E F G | B A G F | E2 F2 | G4 |
+[V:T] B, B, B, B, | B, B, B, B, | B,2 B,2 | E4 |
+[V:B] B,, B,, B,, B,, | B,, B,, B,, B,, | E,2 E,2 | E,4 |
+[V:S] G G G A | B B B G | A2 G2 | A4 |
+w: Count your ma- ny bless- ings, Name them one by one,
+w: Count your ma- ny bless- ings, Ev- ery doubt will fly,
+w: Count your ma- ny bless- ings. Wealth can ne- ver buy
+w: Count your ma- ny bless- ings, An- gels will at- tend,
+[V:A] E E E F | G G G E | F2 E2 | F4 |
+[V:T] B, B, B, B, | E E E B, | B,2 B,2 | B,4 |
+[V:B] E, E, E, E, | E, E, E, E, | B,,2 B,,2 | B,,4 |
+[V:S] F G A B | d c B A | G2 F2 | E4 |
+w: And it will sur- prise you What the Lord hath done.
+w: And you will keep sing- ing As the days go by.
+w: Your re- ward in Hea- ven, Nor your home on high.
+w: Help and com- fort give you To your jour- ney’s end.
+[V:A] D E F G | B A G F | E2 D2 | E4 |
+[V:T] B, B, B, B, | B, B, B, B, | B,2 A,2 | G,4 |
+[V:B] B,, B,, B,, B,, | B,, B,, B,, B,, | B,,2 B,,2 | E,4 |
+[V:S] B3 B | e B B G | A2 A2 | A4 |
+w: Count your bless- ings, Name them one by one,
+w: Count your bless- ings, Name them one by one,
+w: Count your bless- ings, Name them one by one,
+w: Count your bless- ings, Name them one by one,
+[V:A] G3 G | G G G E | (F E) (D C) | B,4 |
+[V:T] (E E E1/2 E3/2) | B, B,3 | (B, B,) (B, B,) | B,4 |
+[V:B] (E, E, G,1/2 B,3/2) | E, E,3 | (B,, B,,) (B,, B,,) | B,,4 |
+[V:S] A3 A | d c B A | G2 A2 | B4 |
+w: Count your bless- ings, See what God hath done!
+w: Count your bless- ings, See what God hath done!
+w: Count your bless- ings, See what God hath done!
+w: Count your bless- ings, See what God hath done!
+[V:A] F3 F | B A G F | E2 F2 | G4 |
+[V:T] (B, B, B,1/2 B,3/2) | B, B,3 | (B, F) (E E) | E4 |
+[V:B] (B,, B,, B,,1/2 B,,3/2) | B,, B,,3 | (B, B,) (B, B,) | E,4 |
+[V:S] e3 e | d1/2 c3/2 d d | c2 c2 | B4 |
+w: Count your bless- ings, Name them one by one,
+w: Count your bless- ings, Name them one by one,
+w: Count your bless- ings, Name them one by one,
+w: Count your bless- ings, Name them one by one,
+[V:A] G3 G | B1/2 A3/2 A A | A2 A2 | A4 |
+[V:T] (B, B, B,1/2 E3/2) | E1/2 E3/2 F F | E2 E2 | D4 |
+[V:B] (E, E, E,1/2 E,3/2) | A,1/2 A,3/2 B, B, | B,2 B,2 | B,4 |
+[V:S] e e d e | d c B A | G2 F2 | E4 |]
+w: And it will sur- prise you What the Lord hath done.
+w: And it will sur- prise you What the Lord hath done.
+w: And it will sur- prise you What the Lord hath done.
+w: And it will sur- prise you What the Lord hath done.
+[V:A] G G A G | B A =E F | E2 D2 | E4 |]
+[V:T] E B, B, E | E E C C | B,2 A,2 | G,4 |]
+[V:B] E, E, F, G, | A, A, G, F, | B,2 B,,2 | E,4 |]

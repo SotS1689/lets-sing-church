@@ -1,0 +1,46 @@
+X:1
+M:3/4
+L:1/8
+Q:1/4=105
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] F2 F2 G2 | E3 F G2 | A2 A2 B2 | A3 G F2 |
+w: 1.~My coun- try, ’tis of thee, Sweet land of lib- er- ty,
+w: 2.~My na- tive coun- try, thee, Land of the no- ble free,
+w: 3.~No more shall tyr- ants here With haugh- ty steps ap- pear,
+w: 4.~Let mu- sic swell the breeze, And ring from all the trees,
+w: 5.~Our fa- thers’ God, to Thee, Au- thor of lib- er- ty,
+[V:A] C2 D2 D2 | C3 D E2 | F2 F2 G2 | F3 E F2 |
+[V:T] A,2 A,2 B,2 | G,3 B, B,2 | C2 D2 D2 | C3 B, A,2 |
+[V:B] F,2 D,2 B,,2 | C,3 C, C,2 | F,2 D,2 B,,2 | C,3 C, D,2 |
+[V:S] G2 F2 E2 | F6 | c2 c2 c2 | c3 B A2 |
+w: Of thee I sing; Land where my fa- thers died,
+w: Thy name I love; I love thy rocks and rills,
+w: And sol- dier bands; No more shall tyr- ants tread
+w: Sweet free- dom’s song; Let mor- tal tongues a- wake;
+w: To Thee we sing; Long may our land be bright
+[V:A] D2 C2 C2 | C6 | A2 A2 A2 | A3 G F2 |
+[V:T] B,2 A,2 G,2 | A,6 | C2 C2 C2 | C3 C C2 |
+[V:B] B,,2 C,2 C,2 | F,6 | F,2 A,2 C2 | F,3 F, F,2 |
+[V:S] B2 B2 B2 | B3 A G2 | A2 (B A) (G F) | A3 B c2 |
+w: Land of the pil- grims’ pride, From ev- _ ery _ moun- tain- side,
+w: Thy woods and tem- pled hills; My heart _ with _ rap- ture thrills,
+w: A- bove the pa- triot dead— No more _ our _ blood be shed
+w: Let all that breathe par- take; Let rocks _ their _ si- lence break,
+w: With free- dom’s ho- ly light; Pro- tect _ us _ by Thy might,
+[V:A] G2 G2 G2 | G3 F E2 | F2 F2 F2 | F3 F F2 |
+[V:T] C2 C2 C2 | C3 C C2 | C2 (D C) (B, A,) | C3 C C2 |
+[V:B] C,2 E,2 G,2 | C,3 C, C,2 | F,2 F,2 F,2 | F,3 G, A,2 |
+[V:S] (d B) A2 G2 | F6 |]
+w: Let _ free- dom ring!
+w: Like _ that a- bove.
+w: By _ al- ien hands.
+w: The _ sound pro- long.
+w: Great _ God, our king.
+[V:A] (F G) F2 E2 | F6 |]
+[V:T] (B, D) C2 B,2 | A,6 |]
+[V:B] B,2 C2 C,2 | F,6 |]

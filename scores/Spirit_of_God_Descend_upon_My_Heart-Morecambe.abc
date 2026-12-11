@@ -1,0 +1,45 @@
+X:1
+M:4/4
+L:1/8
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] E4 E2 E2 | F4 E4 | A2 G2 F2 F2 | E8 |
+w: 1.~Spi- rit of God, de- scend up- on my heart;
+w: 2.~I ask no dream, no pro- phet ec- sta- sies,
+w: 3.~Teach me to feel that Thou art al- ways nigh;
+w: 4.~Hast Thou not bid me love Thee, God and King?
+w: 5.~Teach me to love Thee as Thine an- gels love,
+[V:A] C4 C2 C2 | D4 C4 | C2 C2 C2 B,2 | C8 |
+[V:T] G,4 G,2 G,2 | G,4 G,4 | F,2 G,2 A,2 G,2 | G,8 |
+[V:B] C,4 C,2 C,2 | B,,4 C,4 | F,2 E,2 D,2 G,,2 | C,8 |
+[V:S] c4 B2 A2 | G4 A4 | B2 G2 A2 A2 | G8 |
+w: Wean it from earth; through all its pul- ses move;
+w: No sud- den ren- ding of the veil of clay,
+w: Teach me the strug- gles of the soul to bear.
+w: All, all Thine own, soul, heart and strength and mind.
+w: One ho- ly pas- sion fil- ling all my frame;
+[V:A] E4 ^D2 ^F2 | (E2 G2) G4 | G2 D2 E2 ^F2 | G8 |
+[V:T] (A,2 G,2) ^F,2 B,2 | B,4 ^C4 | D2 B,2 C2 C2 | B,8 |
+[V:B] A,,4 B,,2 ^D,2 | E,4 E,4 | D,2 D,2 D,2 D,2 | G,8 |
+[V:S] G4 G2 G2 | B4 A4 | G2 A2 B2 c2 | d8 |
+w: Stoop to my weak- ness, might- y as Thou art;
+w: No an- gel vi- si- tant, no o- pening skies;
+w: To check the ris- ing doubt, the re- bel sigh,
+w: I see Thy cross; there teach my heart to cling:
+w: The kind- ling of the heaven de- scend- ed Dove,
+[V:A] D4 D2 D2 | F4 F4 | F2 F2 F2 F2 | F8 |
+[V:T] B,4 B,2 B,2 | D4 C4 | B,2 C2 D2 A,2 | B,8 |
+[V:B] G,4 G,2 G,2 | G,4 G,4 | G,2 G,2 G,2 G,2 | G,8 |
+[V:S] e4 d2 c2 | B2 A2 G2 c2 | G4 G4 | G8 |]
+w: And make me love Thee as I ought to love.
+w: But take the dim- ness of my soul a- way.
+w: Teach me the pa- tience of u- nan- swered prayer.
+w: O let me seek Thee, and O let me find!
+w: My heart an al- tar, and Thy love the flame.
+[V:A] E4 F2 G2 | G2 F2 E2 F2 | E4 F4 | E8 |]
+[V:T] (C2 A,2) B,2 C2 | C2 C2 C2 C2 | C4 B,4 | C8 |]
+[V:B] C,4 D,2 E,2 | F,2 F,2 G,2 A,2 | G,4 G,4 | C,8 |]

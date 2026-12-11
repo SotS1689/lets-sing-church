@@ -1,0 +1,70 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=115
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] G2 | E2 (D C) G2 G2 | A6 A2 | (D C) D2 G2 F2 |
+w: 1.~O God, Thou _ faith- ful God, Thou foun- _ tain ev- er
+w: 2.~And grant me, _ Lord, to do, With rea- _ dy heart and
+w: 3.~Oh, let me _ ne- ver speak What bounds _ of truth ex-
+w: 4.~If dan- gers _ ga- ther round, Still keep _ me calm and
+w: 5.~And let me _ with all men, As far _ as in me
+w: 6.~If Thou a _ long- er life Hast here _ on earth de-
+w: 7.~Let me de- _ part this life Con- fid- _ ing in my
+w: 8.~And on that _ sol- emn day When all _ the dead are
+[V:A] D2 | C2 B,2 C2 E2 | F6 D2 | (D C) B,2 C2 D2 |
+[V:T] G,2 | G,2 F,2 G,2 C2 | C6 C2 | (B, A,) (G, F,) G,2 G,2 |
+[V:B] B,,2 | C,2 D,2 E,2 C,2 | F,6 ^F,2 | G,2 (G, F,) (E, D,) (C, B,,) |
+[V:S] (E2 D2) C2 G2 | A2 A2 G2 F2 | E6 D2 | E2 ^F2 G2 A2 |
+w: flow- _ ing, With- out whom no- thing is, All per- fect gifts be-
+w: will- _ ing, What- e’er Thou shalt com- mand, My call- ing here ful-
+w: cee- _ deth; Grant that no id- le word From out my mouth pro-
+w: fear- _ less; Help me to bear the cross When life is dark and
+w: li- _ eth, In peace and friend- ship live, And if Thy gift sup-
+w: creed _ me; If Thou through ma- ny ills To age at length wilt
+w: Sa- _ vior; Do Thou my soul re- ceive That it may live for-
+w: wa- _ king, Stretch o’er my grave Thy hand, Thy- self my slum- bers
+[V:A] D C- C B, G,2 C2 | C2 F2 (F E) D2 | C6 D2 | C2 C2 B,2 E2 |
+[V:T] G,4 E,2 G,2 | F,2 A,2 (B, C) (C B,) | G,6 G,2 | G,2 A,2 G,2 G,2 |
+[V:B] C,2 G,,2 C,2 E,2 | F,2 D,2 G,2 G,,2 | C,6 B,,2 | C,2 (B,, A,,) E,2 (D, C,) |
+[V:S] (B2 A G) G2 G2 | G2 G2 c2 _B2 | A6 A2 | A2 A2 d2 c2 |
+w: stow- _ _ ing, Grant me a heal- thy frame, And give me, Lord, with-
+w: fill- _ _ ing; And do it when I ought, With zeal and jo- y-
+w: cee- _ _ deth; And then, when in my place I must and ought to
+w: cheer- _ _ less, To o- ver- come my foe With words and ac- tions
+w: pli- _ _ eth Great wealth and hon- or fair, Then this re- fuse me
+w: lead _ _ me, Thy pa- tience on me shed. A- vert all sin and
+w: ev- _ _ er; And let my bo- dy have A qui- et rest- ing
+w: break- _ _ ing. Then let me hear Thy voice, Change Thou this earth- ly
+[V:A] D4 D2 D2 | (E D) (E F) G2 E2 | F6 G2 | G2 ^F2 (^F E) (E D) |
+[V:T] (G,2 ^F,2) B,2 G,2 | C2 C2 G,2 C2 | C6 E2 | D2 A,2 (A, G,) (G, ^F,) |
+[V:B] D,4 G,,2 E,2 | C2 (C, D,) E,2 C,2 | F,6 ^C,2 | (D, E,) (D, C,) (B,, C,) D,2 |
+[V:S] B6 G2 | A2 G2 A2 B2 | c6 G2 | G2 (F E) D2 D2 |
+w: in, A con- science free from blame, A soul un- _ hurt by
+w: fulness, And bless the work I’ve wrought, For Thou must _ give suc-
+w: speak, My words grant power and grace Lest I of- _ fend the
+w: kind; When coun- sel I would know, Good coun- sel _ let me
+w: not, That naught be min- gled there Of goods un- _ just- ly
+w: shame And crown my hoar- y head With hon- or _ free from
+w: place With- in a Christ- ian grave; And let it _ sleep in
+w: frame, And bid me aye re- joice With those who _ love Thy
+[V:A] D6 C2 | C2 C2 (F E) F2 | E6 D2 | (E D) C2 C2 B,2 |
+[V:T] G,6 G,2 | F,2 G,2 (D C) D2 | C6 D2 | G,2 A,2 A,2 (G, F,) |
+[V:B] G,,6 E,2 | F,2 E,2 D,2 ^G,,2 | A,,6 B,,2 | (C, B,,) (A,, G,,) F,,2 G,,2 |
+[V:S] C6 |]
+w: sin.
+w: cess.
+w: weak.
+w: find.
+w: got.
+w: blame.
+w: peace.
+w: name.
+[V:A] G,6 |]
+[V:T] E,6 |]
+[V:B] C,,6 |]
