@@ -1,0 +1,34 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=110
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Eb
+[V:S] B2 | e2 d2 c2 B2 | B2 A2 G2 G2 | F2 E2 A2 G2 |
+w: 1.~In Christ there is no East or West, In Him no South or
+w: 2.~In Him shall true hearts ev- ery- where Their high co- mmun- ion
+w: 3.~Join hands, then, mem- bers of the faith, Wha- tever your race may
+w: 4.~In Christ now meet both East and West, In Him meet North and
+[V:A] E2 | G2 G2 E2 E2 | F2 D2 E2 E2 | (C D) E2 D2 E2 |
+[V:T] G,2 | B,2 B,2 A,2 B,2 | B,2 B,2 B,2 B,2 | C2 B,2 A,2 B,2 |
+[V:B] E,2 | E,2 G,2 A,2 G,2 | D,2 B,,2 E,2 E,2 | A,2 G,2 F,2 E,2 |
+[V:S] F6 G2 | A2 G2 c2 B2 | B2 A2 G2 E2 | G2 F2 E2 D2 |
+w: North; But one great fel- low- ship of love Through- out the whole wide
+w: find; His ser- vice is the gol- den cord, Close bind- ing hu- man-
+w: be! Who serves My Fa- ther as His child Is sure- ly kin to
+w: South; All Christ- ly souls are one in Him Through- out the whole wide
+[V:A] D6 E2 | E2 E2 E2 E2 | C2 D2 E2 C2 | E2 C2 B,2 B,2 |
+[V:T] B,6 B,2 | A,2 B,2 C2 E,2 | F,2 F,2 E,2 G,2 | B,2 A,2 G,2 (F, A,) |
+[V:B] B,,6 (E, _D,) | C,2 B,,2 A,,2 G,,2 | F,,2 B,,2 C,2 C,2 | G,,2 A,,2 B,,2 B,,2 |
+[V:S] E6 |]
+w: earth.
+w: kind.
+w: Me.
+w: earth.
+[V:A] B,6 |]
+[V:T] G,6 |]
+[V:B] E,6 |]

@@ -1,0 +1,46 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=115
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] D2 | G2 G2 B2 (A G) | A6 (B c) | d2 (c B) c2 B2 |
+w: 1.~I love Thy king- dom, _ Lord, The _ house of _ Thine a-
+w: 2.~I love Thy church, O _ God. Her _ walls be- _ fore Thee
+w: 3.~If e’er to bless Thy _ sons My _ voice or _ hands de-
+w: 4.~Should I with scof- fers _ join Her _ al- tars _ to a-
+w: 5.~For her my tears shall _ fall For _ her my _ prayers a-
+w: 6.~Be- yond my high- est _ joy I _ prize her _ heav’n- ly
+w: 7.~Je- sus, Thou friend di- _ vine, Our _ Sa- vior _ and our
+w: 8.~Sure as Thy truth shall _ last, To _ Zi- on _ shall be
+[V:A] B,2 | D2 D2 G2 (F E) | F6 G2 | G2 G2 (E F) G2 |
+[V:T] G,2 | G,2 B,2 D2 D2 | D6 D2 | D2 D2 C2 D2 |
+[V:B] G,,2 | B,,2 G,,2 G,2 D,2 | D,6 (G, A,) | B,2 G,2 A,2 G,2 |
+[V:S] A6 d2 | B2 G2 A2 D2 | G2 B2 d2 d2 | e2 (d c) B2 A2 |
+w: bode, The church our blessed Re- deem- er saved With His own _ pre- cious
+w: stand, Dear as the ap- ple of Thine eye, And writ- ten _ on Thy
+w: ny, These hands let u- seful skills for- sake, This voice in _ si- lence
+w: buse? No! Bet- ter far my tongue were dumb, My hand its _ skill should
+w: scend, To her my cares and toils be giv’n Till toils and _ cares shall
+w: ways, Her sweet co- mmun- ion, sol- emn vows, Her hymns of _ love and
+w: king, Thy hand from ev- ery snare and foe Shall great de- _ li- verance
+w: giv’n The brigh- test glo- ries earth can yield And bright- er _ bliss of
+[V:A] F6 D2 | D2 D2 D2 D2 | D2 E2 F2 G2 | G2 A2 B2 F2 |
+[V:T] D6 A,2 | G,2 G,2 F,2 A,2 | B,2 G,2 A,2 B,2 | C2 E2 D2 C2 |
+[V:B] D,6 F,2 | G,2 B,,2 D,2 F,2 | G,2 E,2 D,2 G,2 | C,2 A,,2 D,2 D,2 |
+[V:S] G6 |]
+w: blood.
+w: hand.
+w: die.
+w: lose.
+w: end.
+w: praise.
+w: bring.
+w: Heav’n.
+[V:A] D6 |]
+[V:T] B,6 |]
+[V:B] G,,6 |]

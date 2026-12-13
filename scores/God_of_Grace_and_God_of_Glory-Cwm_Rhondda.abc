@@ -1,0 +1,45 @@
+X: 1
+M: 4/4
+L: 1/4
+%%staves (S1V1 S1V2) | (S2V1 S2V2) 
+V: S1V1 clef=treble 
+V: S1V2 
+V: S2V1 clef=bass 
+V: S2V2 
+K: G
+[V: S1V1] [Q:1/4=120] D E D3/2 G/ | G/F/ G/A/ B A | B G E c |
+w: 1.~God of grace and God _ of _ glo- ry, On Thy peo- ple
+w: 2.~Lo! the hosts of e- _ vil _ ’round us, Scorn Thy Christ, as-
+w: 3.~Cure Thy child- ren’s warr- _ ing _ mad- ness, Bend our pride to
+w: 4.~Set our feet on lof- _ ty _ pla- ces, Gird our lives that
+w: 5.~Save us from weak re- _ sig- _ na- tion, To the e- vils
+[V: S1V2]  B, C D3/2 D/ | D D/E/ D D | D C E E |
+[V: S2V1]  G, G, G,3/2 B,/ | B,/A,/ G, G, F, | G, G, G, G, |
+[V: S2V2]  G,, C, B,, A,, | G,,/A,,/ B,,/C,/ D, D, | G, E, C, A,, |
+[V: S1V1]  B A G2 | D E D3/2 G/ | G/F/ G/A/ B A | B c d c/A/ |
+w: pour Thy power. Crown Thine an- cient Church’- _ s _ stor- y, Bring her bud to _
+w: sail His ways. From the fears that long _ have _ bound us, Free our hearts to _
+w: Thy con- trol. Shame our wan- ton self- _ ish _ glad- ness, Rich in things and _
+w: they may be, Ar- mored with all Christ\-- _ like _ gra- ces, In the fight to _
+w: we de- plore. Let the search for Thy _ sal- _ va- tion, Be our glo- ry _
+[V: S1V2]  D C B,2 | B, C D3/2 D/ | D D/E/ D D | D E D E |
+[V: S2V1]  G, F, G,2 | G, G, G,3/2 B,/ | B,/A,/ G, G, F, | G, G, G, G,/C/ |
+[V: S2V2]  D, D, G,,2 | G,, C, B,, A,, | G,,/A,,/ B,,/C,/ D, D, | G, E, B,, C, |
+[V: S1V1]  G F G2 | A3/2 B/ c A | B3/2 c/ (d B) | d3/2 d/
+w: glor- ious flower. Grant us wis- dom, grant us cou- rage, For the
+w: faith and praise. Grant us wis- dom, grant us cou- rage, For the
+w: poor in soul. Grant us wis- dom, grant us cou- rage, Lest we
+w: set men free. Grant us wis- dom, grant us cou- rage, That we
+w: ev- er- more. Grant us wis- dom, grant us cou- rage, Ser- ving
+[V: S1V2]  D D D2 | F3/2 G/ A D | G3/2 A/ (B/A/ G) | G3/2 G/
+[V: S2V1]  B, A, B,2 | C3/2 B,/ A,/G,/ F,/A,/ | D3/2 C/ (B, D) | D3/2 D/
+[V: S2V2]  D, D, G,,2 | D,3/2 D,/ D,/E,/ F, | G,3/2 D,/ (G,/A,/ B,) | B,3/2 B,/
+[V: S1V1]  d/d/ d/d/ | d4 | d3/2 c/ B/d/ c/A/ | G F G2 |]
+w: fa- cing of this hour, For the fa- _ cing _ of this hour.
+w: liv- ing of these days, For the liv- _ ing _ of these days.
+w: miss Thy king- dom’s goal, Lest we miss _ Thy _ king- dom’s goal.
+w: fail not man nor Thee, That we fail _ not _ man nor Thee.
+w: Thee whom we a- dore, Ser- ving Thee _ whom _ we a- dore.
+[V: S1V2]  F/G/ D/G/ | (F D/F/ A2) | G3/2 F/ G E | D D D2 |]
+[V: S2V1]  C/B,/ A,/G,/ | D4 | D3/2 D/ D/B,/ A,/C/ | B, A,/C/ B,2 |]
+[V: S2V2]  A,/G,/ F,/E,/ | (D, F,/A,/ C2) | B,3/2 A,/ G, C, | D, D, G,2 |]

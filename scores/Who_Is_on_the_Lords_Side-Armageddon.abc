@@ -1,0 +1,19 @@
+X:1
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] G G e d | c2 G2 | A A c c | G4 | ^G G A c | e2 d2 | c A G ^F | G4 | G G A E | G2 F2 | B G c E | D4 | E C F D | G E A F | E2 D2 | C4 | c G E C | A2 G2 | C D E F | G4 | c3/2 c/ c c | e2 c2 | G c d3/2 c/ | c4 |]
+w: 1.~Who is on the Lord’s side? Who will serve the King? Who will be His help- ers, O- ther lives to bring? Who will leave the world’s side? Who will face the foe? Who is on the Lord’s side? Who for Him will go? By Thy call of mer- cy, By Thy grace di- vine, We are on the Lord’s side— Sa- vior, we are Thine.
+w: 2.~Not for weight of glo- ry, Not for crown and palm, En- ter we the ar- my, Raise the war- rior psalm; But for love that clai- meth Lives for whom He died: He whom Je- sus na- meth Must be on His side. By Thy love cons- trai- ning, By Thy grace di- vine, We are on the Lord’s side— Sa- vior, we are Thine.
+w: 3.~Je- sus, Thou hast bought us, Not with gold or gem, But with Thine own life blood, For Thy di- a- dem; With Thy bless- ing fil- ling Each who comes to Thee, Thou hast made us will- ing, Thou hast made us free. By Thy grand re- demp- tion, By Thy grace di- vine, We are on the Lord’s side— Sa- vior, we are Thine.
+w: 4.~Fierce may be the con- flict, Strong may be the foe, But the King’s own ar- my None can ov- er- throw. ’Round His stand- ard rang- ing, Vic- tory is se- cure, For His truth un- chang- ing Makes the tri- umph sure. Jo- y- fully en- li- sting, By Thy grace di- vine, We are on the Lord’s side— Sa- vior, we are Thine.
+w: 5.~Cho- sen to be sol- diers, In an al- ien land, Cho- sen, called, and faith- ful, For our cap- tain’s band; In the ser- vice ro- yal, Let us not grow cold; Let us be right lo- yal, No- ble, true and bold. Mas- ter, Thou wilt keep us, By Thy grace di- vine, Al- ways on the Lord’s side— Sa- vior, al- ways Thine.
+[V:A] E E G G | G2 E2 | F F F F | E4 | E E E E | E2 ^G2 | A E D D | D4 | E E ^C C | E2 D2 | F F E C | B,4 | C C B, B, | C C C C | C2 B,2 | C4 | C G E C | F2 E2 | C D E F | G4 | E3/2 E/ A A | G2 G2 | E E F3/2 F/ | E4 |]
+[V:T] C C C B, | C2 C2 | C C C C | C4 | D D C C | B,2 E2 | E C B, A, | B,4 | G, G, G, G, | G, A, G, C | D D C C | G, F, E, D, | G, G, G, G, | G, G, A, C | G,2 G, F, | E,4 | C G, E, C, | C2 C2 | C, D, E, F, | G,4 | C3/2 C/ C C | C2 C2 | C C B,3/2 G,/ | G,4 |]
+[V:B] C, C, C G, | E,2 C,2 | F, F, A, A, | C4 | B, B, A, A, | ^G,2 E,2 | A, C, D, D, | G,,4 | G, G, G, G, | G, A, G, C | G, G, G, G, | G, F, E, D, | C, E, D, F, | E, G, F, A, | G,2 G,,2 | C,4 | C, G, E, C, | F,2 C,2 | C, D, E, F, | G,4 | A,3/2 A,/ F, F, | C2 E, F, | G, G, G,,3/2 G,,/ | C,4 |]

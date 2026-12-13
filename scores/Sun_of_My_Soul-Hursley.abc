@@ -1,0 +1,50 @@
+X:1
+M:3/4
+L:1/8
+Q:1/4=140
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] F2 F2 F2 | (F2 E2) F2 | (G2 A2) G2 | F6 |
+w: 1.~Sun of my soul, _ Thou Sa- _ vior dear,
+w: 2.~When the soft dews _ of kind- _ ly sleep
+w: 3.~A- bide with me _ from morn _ till eve,
+w: 4.~If some poor wan- _ dering child _ of Thine
+w: 5.~Watch by the sick, _ en- rich _ the poor
+w: 6.~Come near and bless _ us when _ we wake,
+[V:A] C2 C2 C2 | C4 C2 | E4 E2 | F6 |
+[V:T] A,2 A,2 A,2 | (A,2 G,2) A,2 | (B,2 C2) B,2 | A,6 |
+[V:B] F,2 F,2 F,2 | F,4 F,2 | C,4 C,2 | F,6 |
+[V:S] A2 A2 A2 | (A2 G2) A2 | (c2 B2) A2 | G6 |
+w: It is not night _ if Thou _ be near;
+w: My wea- ried eye- _ lids gent- _ ly steep,
+w: For with- out Thee _ I can- _ not live;
+w: Has spurned to- day _ the voice _ di- vine,
+w: With bless- ings from _ Thy bound- _ less store;
+w: Ere through the world _ our way _ we take,
+[V:A] F2 F2 F2 | F2 E2 F2 | (F2 E2) F2 | E6 |
+[V:T] C2 C2 C2 | C4 C2 | C4 C2 | C6 |
+[V:B] F,2 F,2 F,2 | F,4 F,2 | (A,2 G,2) F,2 | C,6 |
+[V:S] G2 G2 A2 | B4 G2 | A4 B2 | c6 |
+w: O may no earth- born cloud a- rise
+w: Be my last thought, how sweet to rest
+w: A- bide with me when night is nigh,
+w: Now, Lord, the gra- cious work be- gin;
+w: Be ev- ery mour- ner’s sleep to- night,
+w: Till in the o- cean of Thy love
+[V:A] E2 G2 ^F2 | (G2 D2) E2 | F4 F2 | E6 |
+[V:T] C2 D2 C2 | B,4 C2 | C4 F,2 | G,6 |
+[V:B] C2 B,2 A,2 | G,4 C,2 | F,4 D,2 | C,6 |
+[V:S] d2 d2 d2 | c4 A2 | (B2 A2) G2 | F6 |]
+w: To hide Thee from Thy ser- _ vant’s eyes.
+w: For- ev- er on my Sa- _ vior’s breast.
+w: For with- out Thee I dare _ not die.
+w: Let him no more lie down _ in sin.
+w: Like in- fants’ slum- bers, pure _ and right.
+w: We lose our- selves in Heaven _ a- bove.
+[V:A] F2 F2 F2 | (F2 E2) F2 | F4 E2 | F6 |]
+[V:T] B,2 B,2 B,2 | G,4 F,2 | D2 C2 B,2 | A,6 |]
+[V:B] B,,2 B,,2 B,,2 | C,4 D,2 | B,,2 C,2 C,2 | F,6 |]

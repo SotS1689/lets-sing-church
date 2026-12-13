@@ -1,0 +1,27 @@
+X: 1
+M: 4/4
+L: 1/4
+%%staves (S1V1 S1V2) | (S2V1 S2V2) 
+V: S1V1 clef=treble 
+V: S1V2 
+V: S2V1 clef=bass 
+V: S2V2 
+K: D
+[V: S1V1] [Q:1/4=140] D2 F G | A2 (B c) | d2 (c B) | A4 | A2 A A | B2 A2 | G2 F2 | E4 |
+w: 1.~From all that dwell be- _ low the _ skies, Let the Cre- a- tor’s praise a- rise;
+w: 2.~E- ter- nal are Thy _ mer- cies, _ Lord; E- ter- nal truth at- tends Thy Word.
+w: 3.~Your lof- ty themes, ye _ mor- tals, _ bring, In songs of praise di- vi- nely sing;
+w: 4.~In ev- ery land be- _ gin the _ song; To ev- ery land the strains be- long;
+w: 5.~He lives to si- lence * all my * fears, He lives to wipe a- way my tears 
+[V: S1V2]  D2 D C | D2 (D G) | F2 (E D) | C4 | D2 D D | D2 (D A,) | (B, C) D2 | C4 |
+[V: S2V1]  F,2 A, A, | A,2 G,2 | A,2 (A, ^G,) |  A,4 | F,2 F, A, | G,2 (A, F,) | G,2 A,2 | A,4 |
+[V: S2V2]  D,2 D, E, | F,2 (G, E,) | D,2 E,2 | A,,4 | D,2 D, F, | G,2 F,2 | E,2 D,2 | A,,4 |
+[V: S1V1]  F2 F E | (D F) (A d) | (B A) (G F) | E4 | A2 B c | d3 G | F2 E2 | D4 |]
+w: Let the Re- deem- _ er’s _ name _ be _ sung, Through ev- ery land, by ev- ery tongue.
+w: Thy praise shall sound _ from _ shore _ to _ shore, Till suns shall rise and set no more.
+w: The great sal- va- _ tion _ loud _ pro- _ claim, And shout for joy the Sa- vior’s name.
+w: In cheer- ful sounds _ all _ voi- _ ces _ raise, And fill the world with loud- est praise.
+w: He lives to calm * my * trou- * bled * heart, He lives all bless- ings to im- part. 
+[V: S1V2]  D2 D C | (A, D) D2 | D2 (C D) | C4 | D2 D E | (F3/2 E/ D) E | D2 C2 | D4 |]
+[V: S2V1]  A,2 A, G, | (F, G,) A,2 | (G, D) A,2 | A,4 | A,2 G, G, | (F,3/2 G,/ A,) B, | A,2 G,2 | F,4 |]
+[V: S2V2]  D,2 D, A,, | D,2 F,2 | (G, F,) (E, D,) | A,,4 | F,2 G, E, | (D,3/2 E,/ F,) G, | A,2 A,,2 | D,4 |]

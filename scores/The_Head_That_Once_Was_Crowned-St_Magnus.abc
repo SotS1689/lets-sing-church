@@ -1,0 +1,20 @@
+X:1
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] D | G A F D | G A B A | B G B ^c | d3 A | B A G F | E A F D | d (d/ c/) B A | G4 |]
+w: 1.~The head that once was crowned with thorns Is crowned with glo- ry now; A ro- yal di- a- dem a- dorns The might- y _ vic- tor’s brow.
+w: 2.~The high- est place that Heav’n af- fords Be- longs to Him by right; The King of kings and Lord of lords, And Heaven’s e- _ ter- nal Light.
+w: 3.~The joy of all who dwell a- bove, The joy of all be- low, To whom He ma- ni- fests His love, And grants His _ name to know.
+w: 4.~To them the cross with all its shame, With all its grace, is giv’n; Their name an ev- er- last- ing name, Their joy the _ joy of Heav’n.
+w: 5.~They suf- fer with their Lord be- low; They reign with Him a- bove; Their pro- fit and their joy to know The mys- tery _ of His love.
+w: 6.~The cross He bore is life and health, Though shame and death to Him, His peo- ple’s hope, His peo- ple’s wealth, Their ev- er- _ last- ing theme.
+[V:A] B, | B, E D D | D D D D | D D D G | F3 F | G F E D | C E D D | G/ F/ E D C/ C/ | B,4 |]
+[V:T] G, | G, C A, F, | G, F, G, F, | G, B, B,/ A,/ G, | A,3 D | D D B, B,/ A,/ | G, C A, F, | G, G, G, F, | G,4 |]
+[V:B] G, | E, C, D, C,/ C,/ | B,, D, G,, D, | G,, G, G,/ F,/ E, | D,3 D, | G, D, E, B,, | C, A,, D, D,/ C,/ | B,, B,, D, D, | G,4 |]

@@ -1,0 +1,18 @@
+X:1
+M:4/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Bb
+[V:S] F | (G/ A/) B B A | B3 z/ F/- | F/ B (A/ G/) F B/- | B/ D E F F/- | F/ (G/ A/) B c c/- | c/ d3 F/- | F/ B (A/ G/) F B/- | B/ D E F F/- | F/ (G/ A/) B B A/- | A/ B3 (B/ | c/) d c d e/- | e/ c (A/ B/) c (B/ | c/) d c d e/- | e/ c3 F/- | F/ B (A/ G/) F B/- | B/ D E F3/2 |]
+w: 1.~Fill Thou _ my life, O Lord my _ God, In _ ev- ery _ part with praise, That _ my _ whole be- ing _ may pro- _ claim Thy _ be- ing _ and Thy ways. Not _ for _ the lip of _ praise a- _ lone, Nor e’en the _ prais- ing _ heart I _ ask, but for a _ life made _ up Of _ praise in _ ev- ery part!
+w: 2.~Praise in _ the com- mon words I _ speak, Life’s _ com- mon _ looks and tones, In _ fel- _ low- ship in _ hearth and _ board With _ my be- _ lov- èd ones; Not _ in _ the tem- ple _ crowd a- _ lone Where ho- ly _ voi- ces _ chime, But _ in the si- lent _ paths of _ earth, The _ qui- et _ rooms of time.
+w: 3.~Fill ev- _ ery part of me with _ praise; Let _ all my _ be- ing speak Of _ Thee _ and of Thy _ love, O _ Lord, Poor _ though I _ be, and weak. So _ shalt _ Thou, Lord, from _ me, e’en _ me, Re- ceive the _ glo- ry _ due; And _ so shall I be- _ gin on _ earth The _ song for- _ ev- er new.
+w: 4.~So shall _ each fear, each fret, each _ care Be _ turned in- _ to a song, And _ ev- _ ery win- ding _ of the _ way The _ e- cho _ shall pro- long; So _ shall _ no part of _ day or _ night From sa- cred- _ ness be _ free; But _ all my life, in _ ev- ery _ step Be _ fel- low- _ ship with Thee.
+[V:A] D | E D/ E/ F F | F3 z/ F/- | F/ B A/ G/ F F/- | F/ D C/ B,/ C D/- | D/ E F G F/- | F/ F3 F/- | F/ B A/ G/ F F/- | F/ D C/ B,/ C D/- | D/ E D/ E/ F F/- | F/ F3 D/ | E/ F F F G/- | G/ F F F D/ | E/ F F F G/- | G/ F3 F/- | F/ B A/ G/ F F/- | F/ D C/ B,/ C3/2 |]
+[V:T] B, | B, B, C C | D3 z/ F,/- | F,/ B, A,/ G,/ F, B,/- | B,/ B, B, A, B,/- | B,/ B, B, B, A,/- | A,/ B,3 F,/- | F,/ B, A,/ G,/ F, B,/- | B,/ B, B, A, B,/- | B,/ B, B, C C/- | C/ D3 B,/- | B,/ B, C B, B,/- | B,/ A, F,/ G,/ A, B,/- | B,/ B, C B, B,/- | B,/ A,3 F,/- | F,/ B, A,/ G,/ F, B,/- | B,/ B, B, A,3/2 |]
+[V:B] B,, | E, G, F, F, | B,,3 z/ F,/- | F,/ B, A,/ G,/ F, D,/- | D,/ G, G, F, B,,/- | B,,/ E, D, E, F,/- | F,/ B,,3 F,/- | F,/ B, A,/ G,/ F, D,/- | D,/ G, G, F, B,,/- | B,,/ E, G, F, F,/- | F,/ B,,3 B,/- | B,/ B, A, B, E,/- | E,/ F, F, F, B,/- | B,/ B, A, B, E,/- | E,/ F,3 F,/- | F,/ B, A,/ G,/ F, D,/- | D,/ G, G, F,3/2 |]

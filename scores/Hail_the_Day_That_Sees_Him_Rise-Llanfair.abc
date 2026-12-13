@@ -1,0 +1,65 @@
+X: 1
+M: 4/4
+L: 1/4
+%%staves (S1V1 S1V2) | (S2V1 S2V2) 
+V: S1V1 clef=treble 
+V: S1V2 
+V: S2V1 clef=bass 
+V: S2V2 
+K: F
+[V: S1V1] [Q:1/4=120] F F A A | c B/A/ G2 | (c3/2 B/ A) B/A/ | G2 F2 |
+w: 1.~Hail the day that sees Him _ rise, Al- _ _ le- _ lu- ia!
+w: 2.~There the glor- ious tri- umph _ waits, Al- _ _ le- _ lu- ia!
+w: 3.~Cir- cled round with an- gel _ powers, Al- _ _ le- _ lu- ia!
+w: 4.~Him though high- est Heav’n re- _ ceives, Al- _ _ le- _ lu- ia!
+w: 5.~See! He lifts His hands a- _ bove, Al- _ _ le- _ lu- ia!
+w: 6.~Still for us His death He _ pleads, Al- _ _ le- _ lu- ia!
+w: 7.~Mas- ter (will we ev- er _ say), Al- _ _ le- _ lu- ia!
+w: 8.~Grant, though part- ed from our _ sight, Al- _ _ le- _ lu- ia!
+w: 9.~Ev- er up- ward let us _ move, Al- _ _ le- _ lu- ia!
+w: 10.~There we shall with Thee re- _ main, Al- _ _ le- _ lu- ia!
+[V: S1V2]  C C F F | F G/F/ E2 | (C D/E/ F) F | (F E) F2 |
+[V: S2V1]  A, A, F, F, | C D G,2 | (A,3/2 B,/ C) B,/C/ | (D C) A,2 |
+[V: S2V2]  F, F, D, D, | A,, B,, C,2 | (A,3/2 G,/ F,) D,/C,/ | (B,, C,) F,2 |
+[V: S1V1]  F F A A | c B/A/ G2 | (c3/2 B/ A) B/A/ | G2 F2 |
+w: To His throne a- bove the _ skies, Al- _ _ le- _ lu- ia!
+w: Lift your heads, e- ter- nal _ gates, Al- _ _ le- _ lu- ia!
+w: Their tri- um- phant Lord, and _ ours, Al- _ _ le- _ lu- ia!
+w: Still He loves the earth He _ leaves, Al- _ _ le- _ lu- ia!
+w: See! He shows the prints of _ love, Al- _ _ le- _ lu- ia!
+w: Pre- va- lent He in- ter- _ cedes, Al- _ _ le- _ lu- ia!
+w: Tak- en from our head to _ day, Al- _ _ le- _ lu- ia!
+w: Far a- bove yon a- zure _ height, Al- _ _ le- _ lu- ia!
+w: Waf- ted on the wings of _ love, Al- _ _ le- _ lu- ia!
+w: Part- ners of Thy end- less _ reign, Al- _ _ le- _ lu- ia!
+[V: S1V2]  C C F F | F G/F/ E2 | (C D/E/ F) F | (F E) F2 |
+[V: S2V1]  A, A, F, F, | C D G,2 | (A,3/2 B,/ C) B,/C/ | (D C) A,2 |
+[V: S2V2]  F, F, D, D, | A,, B,, C,2 | (A,3/2 G,/ F,) D,/C,/ | (B,, C,) F,2 |
+[V: S1V1]  A A c c | d/c/ B/A/ G2 | (A3/2 G/ A) =B | c2 c2 |
+w: Christ, a- while to mor- _ tals _ given, Al- _ _ le- lu- ia!
+w: Christ hath con- quered death _ and _ sin, Al- _ _ le- lu- ia!
+w: Con- queror o- ver death _ and _ sin, Al- _ _ le- lu- ia!
+w: Though re- tur- ning to _ His _ throne, Al- _ _ le- lu- ia!
+w: Hark! His gra- cious lips _ be- _ stow, Al- _ _ le- lu- ia!
+w: Near Him- self pre- pares _ our _ place, Al- _ _ le- lu- ia!
+w: See Thy faith- ful ser- _ vants, _ see, Al- _ _ le- lu- ia!
+w: Grant our hearts may thi- _ ther _ rise, Al- _ _ le- lu- ia!
+w: Look- ing when our Lord _ shall _ come, Al- _ _ le- lu- ia!
+w: There Thy face un- cloud- _ ed _ see, Al- _ _ le- lu- ia!
+[V: S1V2]  F F _E _E | D D E2 | (F3/2 G/ F) F | (E3/2 F/) E2 |
+[V: S2V1]  F, F, G, A, | B, B, C2 | C3 F, | (G,3/2 A,/) C2 |
+[V: S2V2]  D, D, C, C, | B,, G,, C,2 | (F,3/2 E,/ F,) D, | C,2 (C _B,) |
+[V: S1V1]  F F A A | c B/A/ G2 | (c3/2 B/ A) B/A/ | G2 F2 |]
+w: Rea- scends His na- tive Hea- _ ven, Al- _ _ le- _ lu- ia!
+w: Take the King of glo- ry _ in, Al- _ _ le- _ lu- ia!
+w: Take the King of glo- ry _ in! Al- _ _ le- _ lu- ia!
+w: Still He calls man- kind His _ own, Al- _ _ le- _ lu- ia!
+w: Bless- ings on His church be- _ low, Al- _ _ le- _ lu- ia!
+w: Har- bing- er of hu- man _ race, Al- _ _ le- _ lu- ia!
+w: Ev- er ga- zing up to _ Thee, Al- _ _ le- _ lu- ia!
+w: Seek- ing Thee be- yond the _ skies, Al- _ _ le- _ lu- ia!
+w: Long- ing, ga- sping af- ter _ home, Al- _ _ le- _ lu- ia!
+w: Find our heaven of heavens in _ Thee, Al- _ _ le- _ lu- ia!
+[V: S1V2]  F C C F | F G/F/ E2 | (C D/E/ C) F | (F E) C2 |]
+[V: S2V1]  C C/B,/ A, F, | C D G,2 | (F,3/2 G,/ A,) F, | G,2 A,2 |]
+[V: S2V2]  A, A,/G,/ F, D, | A,, B,, C,2 | (A,,3/2 G,,/ F,,) G,,/A,,/ | (B,, C,) F,,2 |]

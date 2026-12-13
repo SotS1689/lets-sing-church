@@ -1,0 +1,34 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=113
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:C
+[V:S] C2 E2 G2 E2 | (F G) (A B) c4 | e2 e2 d2 c2 | B2 A2 G4 |
+w: 1.~Let us, with a glad- _ some _ mind, Praise the Lord, for He is kind.
+w: 2.~Let us blaze His name _ a- _ broad, For of gods He is the God.
+w: 3.~He with all com- mand- _ ing _ might Filled the new made world with light.
+w: 4.~He hath, with a pi- _ teous _ eye, Looked up- on our mis- er- y.
+w: 5.~He the gol- den tress- _ èd _ sun Caused all day his course to run.
+w: 6.~Th’horn- èd moon to shine _ by _ night; ’Mid her spang- led sis- ters bright.
+w: 7.~All things liv- ing He _ doth _ feed, His full hand sup- plies their need.
+w: 8.~Let us, with a glad- _ some _ mind, Praise the Lord, for He is kind.
+[V:A] C2 C2 D2 C2 | C2 F2 E4 | G2 G2 G2 G2 | G2 ^F2 G4 |
+[V:T] E,2 A,2 B,2 G,2 | A,2 F,2 G,4 | C2 C2 B,2 C2 | D3 C B,4 |
+[V:B] C,2 A,,2 G,,2 C,2 | F,2 D,2 C,4 | (C, D,) (E, F,) G,2 E,2 | D,2 D,2 G,4 |
+[V:S] d2 (d c) B2 G2 | c2 e2 d4 | e2 (d c) B2 c2 | c2 B2 c4 |]
+w: For His _ mer- cies aye en- dure, Ev- er _ faith- ful, ev- er sure.
+w: For His _ mer- cies aye en- dure, Ev- er _ faith- ful, ev- er sure.
+w: For His _ mer- cies aye en- dure, Ev- er _ faith- ful, ev- er sure.
+w: For His _ mer- cies aye en- dure, Ev- er _ faith- ful, ev- er sure.
+w: For His _ mer- cies aye en- dure, Ev- er _ faith- ful, ev- er sure.
+w: For His _ mer- cies aye en- dure, Ev- er _ faith- ful, ev- er sure.
+w: For His _ mer- cies aye en- dure, Ev- er _ faith- ful, ev- er sure.
+w: For His _ mer- cies aye en- dure, Ev- er _ faith- ful, ev- er sure.
+[V:A] G2 D2 D2 G2 | G2 G2 G4 | G2 G2 G2 G2 | G2 D2 E4 |]
+[V:T] B,2 A,2 G,2 B,2 | C2 C2 B,4 | C2 (B, C) D2 C2 | D2 G,2 G,4 |]
+[V:B] G,2 ^F,2 G,2 (G, =F,) | E,2 C,2 G,4 | C,2 (D, E,) F,2 E,2 | G,2 G,,2 C,4 |]

@@ -1,0 +1,59 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=112
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:A
+[V:S] E2 | A2 A2 E2 E2 | c4 A2 E2 | D2 C2 B,2 A,2 |
+w: 1.~We plow the fields, and scat- ter The good seed on the
+w: 2.~He on- ly is the Ma- ker Of all things near and
+w: 3.~We thank Thee, then, O Fa- ther, For all things bright and
+[V:A] E2 | A2 A2 E2 E2 | c4 A2 E2 | D2 C2 B,2 A,2 |
+[V:T] E,2 | A,2 A,2 E,2 E,2 | C4 A,2 E,2 | D,2 C,2 B,,2 A,,2 |
+[V:B] E,2 | A,2 A,2 E,2 E,2 | C4 A,2 E,2 | D,2 C,2 B,,2 A,,2 |
+[V:S] E6 A2 | G2 F2 E2 c2 | (B2 A2) G2 E2 | F2 c2 B2 ^D2 |
+w: land, But it is fed and wa- _ tered By God’s al- might- y
+w: far; He paints the wa- yside flo- _ wer, He lights the eve- ning
+w: good, The seed time and the har- _ vest, Our life, our health, and
+[V:A] E6 E2 | E2 ^D2 E2 E2 | (E2 ^D2) E2 E2 | E2 E2 ^D2 B,2 |
+[V:T] E,6 A,2 | B,2 B,2 B,2 A,2 | G,2 F,2 E,2 B,2 | C2 F,2 F,2 A,2 |
+[V:B] E,6 C,2 | B,,2 A,,2 G,,2 A,,2 | B,,4 C,2 G,,2 | A,,2 A,,2 B,,2 B,,2 |
+[V:S] E6 E2 | B2 B2 c2 c2 | d4 B2 B2 | e2 e2 d2 c2 |
+w: hand; He sends the snow in win- ter, The warmth to swell the
+w: star; The winds and waves o- bey Him, By Him the birds are
+w: food; No gifts have we to of- fer, For all Thy love im-
+[V:A] B,6 E2 | E2 E2 E2 E2 | E4 E2 E2 | E2 E2 E2 E2 |
+[V:T] G,6 E,2 | G,2 G,2 A,2 A,2 | A,4 G,2 G,2 | A,2 A,2 G,2 A,2 |
+[V:B] E,6 E,2 | D,2 D,2 C,2 C,2 | B,,4 E,2 D,2 | C,2 C,2 B,,2 A,,2 |
+[V:S] B6 E2 | A2 A2 E2 E2 | F4 C2 C2 | D3 B, E2 G2 |
+w: grain, The bree- zes and the sun- shine, And soft re- fresh- ing
+w: fed; Much more to us, His child- ren, He gives our dai- ly
+w: parts, But that which Thou de- si- rest, Our hum- ble, thank- ful
+[V:A] E6 E2 | A2 A2 E2 E2 | F4 C2 C2 | D3 B, E2 D2 |
+[V:T] G,6 E,2 | A,2 A,2 E,2 E,2 | F,4 C,2 C,2 | D,3 B,, E,2 B,2 |
+[V:B] E,6 E,2 | A,2 A,2 E,2 E,2 | F,4 C,2 C,2 | D,3 B,, E,2 E,2 |
+[V:S] A8 | A2 A2 A2 A2 | B4 B2 B2 | c3 e d2 c2 |
+w: rain. All good gifts a- round us Are sent from Heaven a-
+w: bread. All good gifts a- round us Are sent from Heaven a-
+w: hearts. All good gifts a- round us Are sent from Heaven a-
+[V:A] C8 | C2 C2 C2 C2 | E4 E2 G2 | A3 A G2 A2 |
+[V:T] A,8 | E,2 E,2 A,2 C2 | G,4 G,2 E2 | E3 E E2 E2 |
+[V:B] A,,8 | A,,2 E,2 C,2 A,,2 | E,4 E,2 E,2 | A,3 C B,2 A,2 |
+[V:S] B6 B2 | c2 B2 c3 B | A2 G2 A3 E | (F2 B2 A2) G2 |
+w: bove, Then thank the Lord, O thank the Lord For all _ _ His
+w: bove, Then thank the Lord, O thank the Lord For all _ _ His
+w: bove, Then thank the Lord, O thank the Lord For all _ _ His
+[V:A] G6 E2 | E2 E2 E3 E | C2 ^E2 F3 =E | (D2 F2 E4) |
+[V:T] E6 B,2 | A,2 G,2 A,3 G, | F,2 C2 C3 A, | (A,2 D2 C2) B,2 |
+[V:B] E,6 E,2 | A,2 E,2 A,3 E, | F,2 C,2 F,3 C, | (D,2 B,,2 E,4) |
+[V:S] A8 |]
+w: love.
+w: love.
+w: love.
+[V:A] E8 |]
+[V:T] C8 |]
+[V:B] A,,8 |]

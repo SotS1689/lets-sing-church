@@ -1,0 +1,41 @@
+X: 1
+M: 3/2
+L: 1/4
+%%staves (S1V1 S1V2) | (S2V1 S2V2) 
+V: S1V1 clef=treble 
+V: S1V2 
+V: S2V1 clef=bass 
+V: S2V2 
+K: Eb
+[V: S1V1] [Q:1/4=120] E G | B3 G A c | B2 G2 B E | A G F2 F2 | E4 
+w: 1.~I be- lieve in God the Fa- ther, Ma- ker of the heav'n and earth,
+w: 2.~Suf- fered un- der Pon- tius Pi- late, cru- ci- fied, en- du- ring hell,
+w: 3.~At God's right hand he is sea- ted, 'til his com- ing, as he said;
+w: 4.~I be- lieve the church of Je- sus ho- ly, cath- o- lic re- mains;
+[V: S1V2]  E E | G3 E E A | G2 E2 E B, | C/D/ E E2 D2 | E4 
+[V: S2V1]  G, B, | E3 B, C E | E2 B,2 B, G, | A, B, C2 (B, A,) | G,4 
+[V: S2V2]  E, E, | E,3 _D, C, A,, | E,2 E,2 G, G, | F, E, A,,2 B,,2 | E,4 
+[V: S1V1]  E G | B3 G A c | B2 G2 B E | A G F2 F2 | E4 
+w: and in Je- sus Christ, our Sa- vior, God's own Son, of match- less worth;
+w: laid with- in the grave so si- lent, as the pro- phets did fore- tell.
+w: fi- nal judg- ment will be me- ted to the liv- ing and the dead.
+w: we are one thro' all the a- ges, the co- mmun- ion of the saints.
+[V: S1V2]  E E | G3 E E A | G2 E2 E B, | C/D/ E E2 D2 | E4 
+[V: S2V1]  G, B, | E3 B, C E | E2 B,2 B, G, | A, B, C2 (B, A,) | G,4 
+[V: S2V2]  E, E, | E,3 _D, C, A,, | E,2 E,2 G, G, | F, E, A,,2 B,,2 | E,4 
+[V: S1V1]  e d | e3 B c c | B2 B2 e d | e3 B c c | B4 
+w: by the Ho- ly Ghost con- ce- ived, vir- gin Ma- ry bore God's Son,
+w: But the stone\-- sealed tomb was emp- tied on the third day; he a- rose:
+w: I con- fess the Ho- ly Spi- rit has been sent thro' Christ the Son
+w: I be- lieve sins are for- giv- en, that our bod- ies will be raised,
+[V: S1V2]  G A | B3 G A A | G2 G2 G A | B3 G A A | G4 
+[V: S2V1]  B, B, | B,3 E E E | E2 B,2 B, B, | B,3 E E E | E4 
+[V: S2V2]  E, F, | G,3 E, A,, C, | E,2 E,2 E, F, | G,3 E, A,, C, | E,4 
+[V: S1V1]  E G | B3 G A c | B2 G2 B E | A B F2 F2 | E4|]
+w: he in whom I have be- liev- ed: God Al- might- y, Three in One.
+w: in- to hea- ven made his en- try, Might- y Con- queror of his foes.
+w: to ap- ply sal- va- tion's mer- it; God the Spi- rit, Three in One.
+w: life with God is ne- ver end- ed. A- men, let his name be praised!
+[V: S1V2]  E E | G3 E E A | G2 E2 E B, | C/D/ E E2 D2 | E4 |]
+[V: S2V1]  G, B, | E3 B, C E | E2 B,2 B, G, | A, B, C2 (B, A,) | G,4 |]
+[V: S2V2]  E, E, | E,3 _D, C, A,, | E,2 E,2 G, G, | F, E, A,,2 B,,2 | E,4 |]

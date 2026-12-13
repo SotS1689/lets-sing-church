@@ -1,0 +1,42 @@
+X:1
+M:6/8
+L:1/8
+Q:1/4=108
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:F
+[V:S] A3 A G A | B3 A3 | F3 G F E | F6 |
+w: 1.~Take time to be ho- ly, Speak oft with thy Lord;
+w: 2.~Take time to be ho- ly, The world ru- shes on;
+w: 3.~Take time to be ho- ly, Let Him be thy guide;
+w: 4.~Take time to be ho- ly, Be calm in thy soul,
+[V:A] F3 F F F | F3 F3 | F3 C C C | C6 |
+[V:T] C3 C B, C | D3 C3 | A,3 B, A, G, | A,6 |
+[V:B] F,3 F, F, F, | F,3 F,3 | C,3 C, C, C, | F,6 |
+[V:S] A3 A G A | B3 A3 | G3 G G G | G6 |
+w: A- bide in Him al- ways, And feed on His Word.
+w: Spend much time in sec- ret, With Je- sus a- lone.
+w: And run not be- fore Him, What- ev- er be- tide.
+w: Each thought and each mo- tive Be- neath His con- trol.
+[V:A] F3 F F F | F3 F3 | E3 D E F | E6 |
+[V:T] C3 C B, C | D3 C3 | C3 =B, C D | C6 |
+[V:B] F,3 F, F, F, | F,3 F,3 | G,3 G, G, G, | C,6 |
+[V:S] B3 B A G | A3 c3 | B3 B A G | A6 |
+w: Make friends of God’s child- ren, Help those who are weak,
+w: By look- ing to Je- sus, Like Him thou shalt be;
+w: In joy or in sor- row, Still fol- low the Lord,
+w: Thus led by His Spi- rit To foun- tains of love,
+[V:A] G3 G F E | F3 F3 | E3 E F E | F6 |
+[V:T] C3 C C C | C3 A,3 | G,3 G, C C | C6 |
+[V:B] C,3 C, C, C, | F,3 F,3 | C,3 C, C, C, | F,6 |
+[V:S] c3 c B A | d3 B3 | A3 G F E | F6 |]
+w: For- get- ting in no- thing His bless- ing to seek.
+w: Thy friends in thy con- duct His like- ness shall see.
+w: And, look- ing to Je- sus, Still trust in His Word.
+w: Thou soon shalt be fit- ted For ser- vice a- bove.
+[V:A] F3 F E F | F3 F3 | F3 C C C | C6 |]
+[V:T] A,3 C C C | B,3 D3 | C3 B, A, G, | A,6 |]
+[V:B] F,3 A, G, F, | B,3 B,,3 | C,3 C, C, C, | F,6 |]

@@ -1,0 +1,38 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=110
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Ab
+[V:S] c2 c2 c3/2 B1/2 A2 | B2 B2 B3/2 A1/2 F2 | E2 E2 A3/2 G1/2 A3/2 B1/2 | c2 c2 B4 |
+w: 1.~What a fel- low- ship, what a joy di- vine, Lea- ning on the ev- er- last- ing arms;
+w: 2.~O how sweet to walk in this pil- grim way, Lea- ning on the ev- er- last- ing arms;
+w: 3.~What have I to dread? What have I to fear? Lea- ning on the ev- er- last- ing arms;
+[V:A] E2 E2 E3/2 D1/2 C2 | D2 D2 D3/2 D1/2 D2 | C2 C2 C3/2 B,1/2 C3/2 D1/2 | E2 E2 E4 |
+[V:T] A,2 A,2 A,3/2 A,1/2 E,2 | F,2 F,2 F,3/2 F,1/2 A,2 | A,2 A,2 A,3/2 A,1/2 A,3/2 A,1/2 | A,2 A,2 G,4 |
+[V:B] A,,2 A,,2 A,,3/2 A,,1/2 A,,2 | D,2 D,2 D,3/2 D,1/2 D,2 | A,,2 A,,2 A,,3/2 A,,1/2 A,,3/2 A,,1/2 | A,2 A,2 E,4 |
+[V:S] c2 c2 c3/2 B1/2 A2 | B2 B2 B3/2 A1/2 F2 | E2 E2 A3/2 G1/2 A3/2 B1/2 | c2 B2 A4 |
+w: What a bless- ed- ness, What a peace is mine, Lea- ning on the ev- er- last- ing arms.
+w: O how bright the path Grows from day to day, Lea- ning on the ev- er- last- ing arms.
+w: I have bless- èd peace With my Lord so near, Lea- ning on the ev- er- last- ing arms.
+[V:A] E2 E2 E3/2 D1/2 C2 | D2 D2 D3/2 D1/2 D2 | C2 C2 C3/2 B,1/2 C3/2 D1/2 | E2 D2 C4 |
+[V:T] A,2 A,2 A,3/2 A,1/2 E,2 | F,2 F,2 F,3/2 F,1/2 A,2 | A,2 A,2 E,3/2 E,1/2 E,3/2 E,1/2 | A,2 G,2 E,4 |
+[V:B] A,,2 A,,2 A,,3/2 A,,1/2 A,,2 | D,2 D,2 D,3/2 D,1/2 D,2 | E,2 E,2 E,3/2 E,1/2 E,3/2 E,1/2 | E,2 E,2 A,,4 |
+[V:S] c4 A4 | A4 F4 | E2 A3/2 G1/2 A2 B2 | c2 c2 B4 |
+w: Lea- ning, lea- ning, Safe and se- cure from all a- larms;
+w: Lea- ning, lea- ning, Safe and se- cure from all a- larms;
+w: Lea- ning, lea- ning, Safe and se- cure from all a- larms;
+[V:A] E4 C4 | F4 D4 | C2 C3/2 D1/2 E2 E2 | E2 E2 E4 |
+[V:T] A,2 (A,3/2 A,1/2) A,2 A,2 | (A,2 A,3/2 A,1/2) (A,2 A,2) | A,2 E,3/2 E,1/2 A,2 G,2 | A,2 A,2 G,4 |
+[V:B] (A,2 A,3/2 A,1/2) (A,2 A,2) | (D,2 D,3/2 D,1/2) (D,2 D,2) | A,,2 A,,3/2 B,,1/2 C,2 E,2 | A,2 A,2 E,4 |
+[V:S] c4 A4 | A4 F4 | E2 E2 A3/2 G1/2 A3/2 B1/2 | c2 B2 A4 |]
+w: Lea- ning, lea- ning, Lea- ning on the ev- er- last- ing arms.
+w: Lea- ning, lea- ning, Lea- ning on the ev- er- last- ing arms.
+w: Lea- ning, lea- ning, Lea- ning on the ev- er- last- ing arms.
+[V:A] E4 C4 | F4 D4 | C2 C2 C3/2 B,1/2 C3/2 D1/2 | E2 D2 C4 |]
+[V:T] A,2 (A,3/2 A,1/2) A,2 A,2 | (A,2 A,3/2 A,1/2) (A,2 A,2) | A,2 A,2 E,3/2 E,1/2 E,3/2 E,1/2 | A,2 G,2 E,4 |]
+[V:B] (A,2 A,3/2 A,1/2) (A,2 A,2) | (D,2 D,3/2 D,1/2) (D,2 D,2) | E,2 E,2 E,3/2 E,1/2 E,3/2 E,1/2 | E,2 E,2 A,,4 |]

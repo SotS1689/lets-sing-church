@@ -1,0 +1,36 @@
+X: 1
+M: 4/4
+L: 1/4
+%%staves (S1V1 S1V2) | (S2V1 S2V2) 
+V: S1V1 clef=treble 
+V: S1V2 
+V: S2V1 clef=bass 
+V: S2V2 
+K: C
+[V: S1V1] [Q:1/4=100] G E | c G e3/2 d/ | c G A A | G c G F | E2
+w: 1.~Christ is made the sure foun- da- tion, Christ the head and cor- ner- stone;
+w: 2.~All that de- di- ca- ted ci- ty, Dear- ly loved of God on high,
+w: 3.~To this tem- ple, where we call Thee, Come, O Lord of Hosts, to- day;
+w: 4.~Here vouch- safe to all Thy ser- vants What they ask of Thee to gain;
+w: 5.~Laud and hon- or to the Fa- ther, Laud and hon- or to the Son,
+[V: S1V2]  E C | G E G3/2 G/ | G G C C | C C D B, | C2
+[V: S2V1]  C G, | G, C C3/2 B,/ | C C A, C | G, A, G, G, | G,2
+[V: S2V2]  C, C, | E, C, G,3/2 F,/ | E, E, F, F, | E, A,, B,, G,, | C,2
+[V: S1V1]  G E | c G e3/2 d/ | c B c B | A B/c/ B A | G2
+w: Cho- sen of the Lord, and pre- cious, Bind- ing all the _ Church in one,
+w: In ex- ul- tant ju- bi- la- tion, Pours per- pet- ual _ me- lo- dy,
+w: With Thy won- ted lo- ving- kind- ness Hear Thy ser- vants _ as they pray.
+w: What they gain from Thee for- ev- er With the bless- èd _ to re- tain,
+w: Laud and hon- or to the Spi- rit, Ev- er Three and _ ev- er One;
+[V: S1V2]  E C | G G/F/ E3/2 F/ | E E E E | E E G ^F | G2
+[V: S2V1]  C C | G, G, C3/2 B,/ | A, ^G, A, G, | E D/C/ D C | B,2
+[V: S2V2]  C G, | E, E,/D,/ C,3/2 D,/ | E, E, A, E, | C, A,, D, D, | G,,2
+[V: S1V1]  d3/2 d/ | B G e3/2 d/ | c A f e | d c c B | c2 |]
+w: Ho- ly Zi- on’s help for- ev- er, And her con- fi- dence a- lone.
+w: God the One in Three a- dor- ing In glad hymns e- ter- nal- ly.
+w: And Thy full- est be- ne- dic- tion Shed with- in its walls al- way.
+w: And here- af- ter in Thy glo- ry Ev- er- more with Thee to reign.
+w: Con- sub- stan- tial, co\-- e- ter- nal, While un- end- ing a- ges run.
+[V: S1V2]  G3/2 G/ | G G G3/2 E/ | F F A G | F E/F/ G3/2 F/ | E2 |]
+[V: S2V1]  B,3/2 B,/ | D B, C3/2 _B,/ | A, C D G, | A,/B,/ C D D | C2 |]
+[V: S2V2]  G,3/2 G,/ | G, G, C,3/2 C,/ | F, F, D, E, | F,/G,/ A, G, G,, | C,2 |]

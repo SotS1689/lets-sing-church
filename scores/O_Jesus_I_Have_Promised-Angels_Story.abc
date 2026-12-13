@@ -1,0 +1,55 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=110
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] B2 | B3 B A2 G2 | G4 F2 D2 | c3 c B2 A2 |
+w: 1.~O Je- sus, I have pro- mised To serve Thee to the
+w: 2.~O let me feel Thee near me! The world is ev- er
+w: 3.~O let me hear Thee spea- king In ac- cents clear and
+w: 4.~O Je- sus, Thou hast pro- mised To all who fol- low
+w: 5.~O let me see Thy foot- prints, And in them plant mine
+[V:A] D2 | D3 D C2 (B, D) | D4 D2 D2 | D2 F2 G2 D2 |
+[V:T] G,2 | D,2 E,2 F,2 G,2 | B,4 A,2 F,2 | F,2 A,2 G,2 C2 |
+[V:B] G,,2 | G,,2 G,,2 G,,2 (G,, B,,) | D,4 D,2 D,2 | D,3 D, E,2 F,2 |
+[V:S] B6 B2 | d3 d c2 B2 | B4 c2 B2 | A3 G F2 G2 |
+w: end; Be Thou for- ev- er near me, My mas- ter and my
+w: near; I see the sights that dazz- le, The temp- ting sounds I
+w: still, A- bove the storms of pas- sion, The mur- murs of self
+w: Thee That where Thou art in glo- ry There shall Thy ser- vant
+w: own; My hope to fol- low du- ly Is in Thy strength a-
+[V:A] D6 G2 | ^G3 ^G A2 E2 | E4 E2 E2 | E3 ^C ^C2 ^C2 |
+[V:T] B,6 B,2 | B,3 B, E2 D2 | D4 C2 D2 | ^C3 B, A,2 G,2 |
+[V:B] G,6 G,2 | E,3 E, F,2 ^G,2 | ^G,4 A,2 A,2 | A,,3 A,, A,,2 A,,2 |
+[V:S] A6 ^A2 | B3 B A2 G2 | G4 F2 D2 | c3 c B2 A2 |
+w: friend; I shall not fear the bat- tle If Thou art by my
+w: hear; My foes are ev- er near me, A- round me and with-
+w: will. O speak to re- as- sure me, To has- ten or con-
+w: be. And Je- sus, I have pro- mised To serve Thee to the
+w: lone. O guide me, call me, draw me, Up- hold me to the
+[V:A] D6 C2 | B,2 D2 C2 (B, D) | D4 D2 D2 | D2 F2 G2 D2 |
+[V:T] (G,4 F,2) F,2 | G,2 (D, E,) F,2 F,2 | B,4 A,2 F,2 | (F,2 A, A,) G,2 C2 |
+[V:B] D,6 D,2 | G,,2 G,,2 G,,2 (G,, B,,) | D,4 D,2 D,2 | D,3 D, E,2 F,2 |
+[V:S] B6 B2 | e3 d c2 B2 | d4 c2 E2 | G3 F E2 F2 |
+w: side, Nor wan- der from the path- way If Thou wilt be my
+w: in; But Je- sus, draw Thou near- er, And shield my soul from
+w: trol; O speak, and make me lis- ten, Thou guard- ian of my
+w: end; O give me grace to fol- low, My mas- ter and my
+w: end; And then in Heav’n re- ceive me, My Sa- vior and my
+[V:A] D6 G2 | ^G3 ^G A2 E2 | E4 E2 C2 | D3 C C2 C2 |
+[V:T] B,6 B,2 | B,3 B, E2 D2 | B,4 C2 A,2 | B,3 A, G,2 A,2 |
+[V:B] G,6 G,2 | E,3 E, F,2 ^G,2 | ^G,4 A,2 A,,2 | D,3 D, D,2 D,2 |
+[V:S] G6 |]
+w: guide.
+w: sin.
+w: soul.
+w: friend.
+w: friend.
+[V:A] B,6 |]
+[V:T] G,6 |]
+[V:B] G,,6 |]

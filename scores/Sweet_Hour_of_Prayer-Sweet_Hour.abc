@@ -1,0 +1,50 @@
+X:1
+M:6/8
+L:1/8
+Q:1/4=78
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Db
+[V:S] D | F2 G A2 A | B2 c d2 B | A2 F (F E) D |
+w: 1.~Sweet hour of prayer! sweet hour of prayer! That calls me from _ a
+w: 2.~Sweet hour of prayer! sweet hour of prayer! The joys I feel, _ the
+w: 3.~Sweet hour of prayer! sweet hour of prayer! Thy wings shall my _ pe-
+w: 4.~Sweet hour of prayer! sweet hour of prayer! May I thy con- _ so-
+[V:A] D | D2 E F2 F | G2 A B2 G | F2 D (D C) D |
+[V:T] F, | A,2 A, D2 D | D2 D D2 D | D2 A, (A, G,) F, |
+[V:B] D, | D,2 D, D,2 D, | G,2 G, G,2 G, | D,2 D, D,2 D, |
+[V:S] E2 F E2 D | F2 G A2 A | B2 c d2 B | A2 F (F E) D |
+w: world of care, And bids me at my Fa- ther’s throne Make all my wants _ and
+w: bliss I share, Of those whose an- xious spir- its burn With strong de- sires _ for
+w: ti- tion bear To Him whose truth and faith- ful- ness Eng- age the wait- _ ing
+w: la- tion share, Till, from Mount Pis- gah’s lof- ty height, I view my home _ and
+[V:A] C2 D C2 D | D2 E F2 F | G2 A B2 G | F2 D (D C) D |
+[V:T] A,2 A, A,2 F, | A,2 A, D2 D | D2 D D2 D | D2 A, (A, G,) F, |
+[V:B] A,,2 A,, A,,2 D, | D,2 D, D,2 D, | G,2 G, G,2 G, | D,2 D, D,2 D, |
+[V:S] F2 E D3 A | d2 c d2 B | A2 F A2 A | d2 c d2 B |
+w: wi- shes known. In sea- sons of dis- tress and grief, My soul has of- ten
+w: thy re- turn! With such I has- ten to the place Where God my Sa- vior
+w: soul to bless. And since He bids me seek His face, Be- lieve His Word and
+w: take my flight: This robe of flesh I’ll drop and rise To seize the ev- er-
+[V:A] D2 C D3 F | F2 G A2 G | F2 D F2 D | F2 G A2 G |
+[V:T] A,2 G, F,3 A, | A,2 A, A,2 D | D2 A, D2 F, | A,2 A, A,2 D |
+[V:B] A,,2 A,, D,3 D, | D,2 E, F,2 G, | D,2 D, D,2 D, | D,2 E, F,2 G, |
+[V:S] A2 F E2 D | F2 G A2 A | B2 c d2 B | A2 F (F E) D |
+w: found re- lief And oft es- caped the temp- ter’s snare By thy re- turn, _ sweet
+w: shows His face, And glad- ly take my sta- tion there, And wait for thee, _ sweet
+w: trust His grace, I’ll cast on Him my ev- ery care, And wait for thee, _ sweet
+w: last- ing prize; And shout, while pass- ing through the air, Fare- well, fare- well, _ sweet
+[V:A] F2 D C2 D | D2 E F2 F | G2 A B2 G | F2 D (D C) D |
+[V:T] D2 A, A,2 F, | A,2 A, D2 D | D2 D D2 D | D2 A, (A, G,) F, |
+[V:B] D,2 D, A,,2 D, | D,2 D, D,2 D, | G,2 G, G,2 G, | D,2 D, D,2 D, |
+[V:S] F2 E D2 |]
+w: hour of prayer!
+w: hour of prayer!
+w: hour of prayer!
+w: hour of prayer!
+[V:A] D2 C D2 |]
+[V:T] A,2 G, F,2 |]
+[V:B] A,,2 A,, D,2 |]

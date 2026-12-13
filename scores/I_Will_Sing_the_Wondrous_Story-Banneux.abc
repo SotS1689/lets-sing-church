@@ -1,0 +1,19 @@
+X:1
+M:3/4
+L:1/4
+Q:1/4=100
+%%score (S A) (T B)
+V:S clef=treble name=""
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:Eb
+[V:S] G3/4 A1/4 | B3/2 B/ c3/4 B1/4 | e B B3/4 B1/4 | B3/2 B/ c3/4 B1/4 | B2 G3/4 A1/4 | B3/2 B/ c3/4 B1/4 | e B B3/4 e1/4 | d3/2 B/ A3/4 F1/4 | E2 B1/4 c1/4 d1/4 e1/4- | e2- e/ e1/4 d1/4- | d/ c1/4 B2 G1/4- | G3/4 B3/4 B1/4 B- B1/4- | B3/2 (B1/4 c3/4) B1/4 B1/4- | B2- B/ z1/4 B1/4- | B1/4 c/ d/ e3/2- e1/4- | e e1/4 d3/4 c1/4 B3/4- | B- B1/4 G (B3/4 | e1/4) d2- d3/4 | B1/4 A3/4 F1/4 E3/2- E1/4 |]
+w: 1.~I will sing the won- drous stor- y Of the Christ who died for me. How He left His home in glo- ry For the cross of Cal- va- ry. Yes, I’ll sing the _ _ won- drous _ stor- y Of _ the Christ who _ _ died _ for me, _ _ Sing _ it with the _ _ saints in glo- ry, _ _ Ga- thered _ by _ the crys- tal sea. _
+w: 2.~I was lost, but Je- sus found me, Found the sheep that went a- stray, Threw His lov- ing arms a- round me, Drew me back in- to His way. Yes, I’ll sing the _ _ won- drous _ stor- y Of _ the Christ who _ _ died _ for me, _ _ Sing _ it with the _ _ saints in glo- ry, _ _ Ga- thered _ by _ the crys- tal sea. _
+w: 3.~I was bruised, but Je- sus healed me, Faint was I from many a fall, Sight was gone, and fears po- ssessed me, But He freed me from them all. Yes, I’ll sing the _ _ won- drous _ stor- y Of _ the Christ who _ _ died _ for me, _ _ Sing _ it with the _ _ saints in glo- ry, _ _ Ga- thered _ by _ the crys- tal sea. _
+w: 4.~Days of dark- ness still come o’er me, Sor- row’s path I of- ten tread, But the Sa- vior still is with me; By His hand I’m safe- ly led. Yes, I’ll sing the _ _ won- drous _ stor- y Of _ the Christ who _ _ died _ for me, _ _ Sing _ it with the _ _ saints in glo- ry, _ _ Ga- thered _ by _ the crys- tal sea. _
+w: 5.~He will keep me till the ri- ver Rolls its wa- ters at my feet; Then He’ll bear me safe- ly o- ver, Where the loved ones I shall meet. Yes, I’ll sing the _ _ won- drous _ stor- y Of _ the Christ who _ _ died _ for me, _ _ Sing _ it with the _ _ saints in glo- ry, _ _ Ga- thered _ by _ the crys- tal sea. _
+[V:A] E3/4 F1/4 | G3/2 G/ A3/4 G1/4 | G G G3/4 G1/4 | A3/2 A/ A3/4 A1/4 | G2 E3/4 F1/4 | G3/2 G/ A3/4 G1/4 | G G G3/4 G1/4 | F3/2 D/ D3/4 D1/4 | E2 B1/4 =A1/4 _A1/4 G1/4- | G2- G/ G1/4 B1/4- | B/ A1/4 G2 E1/4- | E3/4 G3/4 G1/4 A A1/4- | A/ A1/4 A3/4 A1/4 A3/4 A1/4 G1/4- | G/ G1/4 G3/4 G1/4 G3/4 z1/4 B1/4- | B1/4 =A/ _A/ G3/2- G1/4- | G G1/4 B3/4 A1/4 G3/4- | G- G1/4 E G3/4 | G1/4 F2- F3/4 | D1/4 D3/4 D1/4 B,3/4 B,1/4 C3/4 | C1/4 |]
+[V:T] B,3/4 B,1/4 | E3/2 E/ E3/4 E1/4 | B, E E3/4 E1/4 | D3/2 D/ D3/4 D1/4 | E2 B,3/4 B,1/4 | E3/2 E/ E3/4 E1/4 | B, E E3/4 B,1/4 | B,3/2 B,/ F,3/4 A,1/4 | G,2 z | z3/4 B,3/4 B,1/4 B,3/4 z/ | z3/2 E1/4 E3/4 E1/4 B,1/4- | B,/ B,/ z3/4 D3/4 D1/4 D1/4- | D/ z5/2 | z/ E1/4 E3/4 E1/4 E3/4 z/ | z9/4 B,3/4 | B,1/4 B,3/4 z2 | E1/4 E3/4 E1/4 B,3/4 B,/ z/ | z5/4 B,3/4 B,1/4 B,3/4 | B,1/4 F,3/4 A,1/4 G,3/4 G,1/4 A,3/4 | A,1/4 |]
+[V:B] E,3/4 E,1/4 | E,3/2 E,/ E,3/4 E,1/4 | E, E, E,3/4 E,1/4 | F,3/2 F,/ B,,3/4 B,,1/4 | E,2 E,3/4 E,1/4 | E,3/2 E,/ E,3/4 E,1/4 | E, E, E,3/4 E,1/4 | B,,3/2 B,,/ B,,3/4 B,,1/4 | E,2 z | z3/4 E,3/4 E,1/4 E,3/4 z/ | z3/2 E,1/4 E,3/4 E,1/4 E,1/4- | E,/ E,/ z3/4 B,,3/4 B,,1/4 B,,1/4- | B,,/ z5/2 | z/ E,1/4 E,3/4 E,1/4 E,3/4 z/ | z9/4 E,3/4 | E,1/4 E,3/4 z2 | E,1/4 E,3/4 E,1/4 E,3/4 E,/ z/ | z5/4 B,,3/4 B,,1/4 B,,3/4 | B,,1/4 A,,3/4 A,,1/4 E,3/2- E,1/4 |]

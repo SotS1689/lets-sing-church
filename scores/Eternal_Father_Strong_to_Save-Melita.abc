@@ -1,0 +1,41 @@
+X: 1
+M: 4/4
+L: 1/4
+%%staves (S1V1 S1V2) | (S2V1 S2V2) 
+V: S1V1 clef=treble 
+V: S1V2 
+V: S2V1 clef=bass 
+V: S2V2 
+K: C
+[V: S1V1]  [Q:1/4=100] C | E3/2 E/ G G | A A G G | c d B G |
+w: 1.~E- ter- nal Fa- ther, strong to save, Whose arm hath bound the
+w: 2.~O Christ! Whose voice the wa- ters heard And hushed their ra- ging
+w: 3.~Most Ho- ly Spi- rit! Who didst brood Up- on the cha- os
+w: 4.~O Tri- ni- ty of love and power! Our fam- ily shield in
+[V: S1V2]  C | C3/2 C/ E E | F F E G | G3/2 ^F/ G D/E/ |
+[V: S2V1]  E, | G,3/2 G,/ C3/2 B,/ | A,/B,/ C/D/ E D | C A, B, D/C/ |
+[V: S2V2]  C, | C,3/2 C,/ C, C, | F,/G,/ A,/B,/ C B, | A, D, G, B,,/C,/ |
+[V: S1V1]  G ^F G D | F3/2 F/ E E | G3/2 G/ ^F B |
+w: rest- less wave, Who bidd’st the might- y o- cean deep Its
+w: at Thy Word, Who walked up- on the foa- ming deep, And
+w: dark and rude, And bid its an- gry tu- mult cease, And
+w: dan- ger’s hour; From rock and tem- pest, fire and foe, Pro-
+[V: S1V2]  D D D B, | D3/2 D/ C C | E3/2 E/ D ^F |
+[V: S2V1]  A, A, B, G, | G,3/2 G,/ G, G, | A,3/2 A,/ A, B, |
+[V: S2V2]  D, D, G, G, | B,,3/2 B,,/ C, C, | ^C,3/2 C,/ D, ^D, |
+[V: S1V1]  G ^F E A | G ^F E E | E3/2 E/ F F |
+w: own ap- point- ed li- mits keep; Oh, hear us when we
+w: calm a- midst its rage didst sleep; Oh, hear us when we
+w: give, for wild con- fu- sion, peace; Oh, hear us when we
+w: tect us whe- re- soe’er we go; Thus ev- er- more shall
+[V: S1V2]  E3/2 ^D/ E3/2 ^F/ | E ^D E B, | _B,3/2 B,/ A, C |
+[V: S2V1]  B, A, B, C | B, B, G, G, | G,3/2 G,/ F, A, |
+[V: S2V2]  E, ^F, G, A, | B, B,, E, E, | C,3/2 C,/ F, F, |
+[V: S1V1]  ^F3/2 F/ G G | G A G E | D3/2 C/ C |]
+w: cry to Thee, For those in per- il on the sea!
+w: cry to Thee, For those in per- il on the sea!
+w: cry to Thee, For those in per- il on the sea!
+w: rise to Thee Glad hymns of praise from land and sea.
+[V: S1V2]  C3/2 C/ =B, =F | E D E C | B,3/2 C/ C |]
+[V: S2V1]  A,3/2 A,/ G, D | C C C G, | F,3/2 E,/ E, |]
+[V: S2V2]  D,3/2 D,/ G, B,, | C, ^F,, G,, G,, | G,,3/2 C,/ C, |]

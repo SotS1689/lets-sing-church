@@ -1,0 +1,43 @@
+X:1
+M:4/4
+L:1/8
+Q:1/4=110
+%%score (S A) (T B)
+V:S clef=treble
+V:A clef=treble
+V:T clef=bass
+V:B clef=bass
+K:G
+[V:S] B3 B B2 A2 | c2 B2 A2 G2 | A3 A A2 E2 | G2 F2 E4 |
+w: 1.~Day of judg- ment! Day of won- ders! Hark! the trum- pet’s aw- ful sound,
+w: 2.~See the Judge, our na- ture wea- ring, Clothed in ma- jes- ty di- vine!
+w: 3.~At His call the dead a- wa- ken, Rise to life from earth and sea;
+w: 4.~Hor- rors, past i- ma- gi- na- tion, Will sur- prise your trem- bling heart,
+w: 5.~Sa- tan, who now tries to please you, Lest you ti- mely warn- ing take,
+w: 6.~But to those who have con- fess- èd, Loved and served the Lord be- low,
+w: 7.~Un- der sor- rows and re- proa- ches, May this thought your cou- rage raise!
+[V:A] G3 G G2 G2 | G2 G2 F2 E2 | E3 E E2 E2 | E2 ^D2 E4 |
+[V:T] D3 D D2 C2 | E2 D2 C2 B,2 | C3 B, A,2 ^A,2 | B,2 A,2 G,4 |
+[V:B] G,3 G, G,2 G,2 | G,2 G,2 D,2 E,2 | C,3 C, C,2 C,2 | B,,2 B,,2 E,4 |
+[V:S] B3 B B2 A2 | c2 B2 A2 G2 | A3 A A2 E2 | G2 F2 E4 |
+w: Lou- der than a thou- sand thun- ders, Shakes the vast cre- a- tion round!
+w: You who long for His ap- pear- ing Then shall say, This God is mine!
+w: All the powers of na- ture sha- ken By His look, pre- pare to flee.
+w: When you hear your con- dem- na- tion, Hence, ac- curs- èd wretch, de- part!
+w: When that word is past, will seize you, Plunge you in the burn- ing lake:
+w: He will say, Come near, ye bless- èd, See the king- dom I be- stow;
+w: Swift- ly God’s great day ap- proa- ches, Sighs shall then be changed to praise.
+[V:A] E3 E E2 ^D2 | E2 F2 F2 E2 | E3 E E2 E2 | E2 ^D2 E4 |
+[V:T] G,3 G, B,2 B,2 | A,2 F,2 B,2 B,2 | C3 B, A,2 ^A,2 | B,2 A,2 G,4 |
+[V:B] E,3 E, G,2 F,2 | E,2 ^D,2 E,2 E,2 | A,,3 B,, C,2 C,2 | B,,2 B,,2 E,4 |
+[V:S] c3 c c2 B2 | A3 A A2 E2 | G4 F4 | E8 |]
+w: How the sum- mons Wilt the sin- ner’s heart con- found!
+w: Gra- cious Sa- vior, Own me in that day for Thine!
+w: Ca- reless sin- ner, What will then be- come of thee?
+w: Thou, with Sa- tan And his an- gels, have thy part!
+w: Think, poor sin- ner, Thy e- ter- nal all’s at stake.
+w: You for ev- er Shall My love and glo- ry know.
+w: We shall tri- umph When the world is in a blaze.
+[V:A] c3 c c2 B2 | E3 E E2 E2 | E4 ^D4 | B,8 |]
+[V:T] C3 C C2 B,2 | C3 B, A,2 ^A,2 | B,4 A,4 | G,8 |]
+[V:B] C3 C C2 B,2 | C,3 C, C,2 C,2 | B,,4 B,,4 | E,8 |]
